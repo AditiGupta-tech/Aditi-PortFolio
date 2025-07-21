@@ -124,6 +124,7 @@ const projects = [
       "TailwindCSS",
       "NodeJS",
       "ExpressJS",
+      "Speech-to-Text API"
       "MediaPipe",
       "MongoDB",
       "JSONWebToken",

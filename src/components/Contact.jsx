@@ -64,7 +64,7 @@ const Contact = () => {
         className="flex-[0.6] w-full max-w-[500px] bg-white/5 backdrop-blur-sm p-6 rounded-xl shadow-neon-lg"
       >
         <h2
-          className="text-3xl md:text-4xl font-extrabold glitch pink-text-gradient mb-3"
+          className="text-3xl md:text-3xl sm:text-xl font-extrabold glitch pink-text-gradient mb-3 mx-1"
           data-text="Let's Build Something That Matters."
         >
           Let’s Build Something That Matters.

@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true });
+  const inView = useInView(ref);
   const controls = useAnimation();
 
   useEffect(() => {
@@ -32,12 +32,12 @@ const Footer = () => {
   }, [inView, controls]);
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: { opacity: 0, y: 30 },
     visible: (i) => ({
       opacity: 1,
       y: 0,
       transition: {
-        delay: i * 0.2,
+        delay: i * 0.3 + 0.2,
         type: "spring",
         stiffness: 60,
       },
@@ -47,7 +47,7 @@ const Footer = () => {
   return (
     <footer
       ref={ref}
-      className="w-full py-3 mt-10 flex justify-center gap-8 mb-2"
+      className="w-full py-3 mt-10 flex justify-center gap-8 mb-3"
     >
       {links.map(({ href, icon, label }, index) => (
         <motion.a

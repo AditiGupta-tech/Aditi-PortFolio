@@ -121,6 +121,7 @@ const projects = [
       "An inclusive learning space tailored for children with dyslexia, with comprehensive awareness tools for parents and educators.",
     tech: [
       "ViteJS",
+      "TypeScript",
       "TailwindCSS",
       "NodeJS",
       "ExpressJS",

@@ -356,6 +356,13 @@ const experiences = {
   ],
 };
 
+const latest = {
+  title: "🚀 Project Admin, GSSoC'25",
+  message: "Check out NeoNest: my open-source project under GSSoC'25. Let's build something amazing and impactful together!",
+  link: "https://github.com/AditiGupta-tech/neonest",
+  linkText: "Contribute Now",
+};
+
 export {
   navLinks,
   services,
@@ -363,4 +370,5 @@ export {
   projects,
   achievements,
   experiences,
+  latest,
 };

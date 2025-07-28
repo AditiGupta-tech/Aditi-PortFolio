@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { styles } from "../styles";
 import { ChevronDown } from "lucide-react";
+import Latest from "./Latest";
 
 const typingText = "Building with Logic ⚙️, Styling with Spark ⚡";
 const matrixChars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*";
@@ -47,8 +48,8 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative w-full min-h-screen flex flex-col justify-center items-center mx-auto px-5 sm:px-10 pt-20 pb-10">
-      <div className="max-w-7xl w-full flex flex-col gap-6 items-start">
+    <section className="relative w-full min-h-screen flex flex-col justify-between items-center mx-auto px-5 sm:px-10 pt-[60px] pb-8">
+      <div className="max-w-7xl w-full flex flex-col gap-6 items-start flex-grow"> {/* Added flex-grow */}
         <div className="flex flex-row items-start gap-5">
           <div className="flex flex-col justify-center items-center mt-2">
             <div className="w-4 h-4 rounded-full neon-pulse-dot" />
@@ -102,11 +103,15 @@ const Hero = () => {
         </div>
       </div>
 
-      <a href="#about" className="absolute bottom-5">
-        <div className="p-2 rounded-full border-2 border-pink-500 shadow-neonPink animate-pulse hover:scale-105 transition-all cursor-pointer">
-          <ChevronDown className="w-6 h-6 text-pink-400" />
-        </div>
-      </a>
+      <div className="flex flex-col items-center justify-end gap-5"> 
+        <Latest />
+
+        <a href="#about" className="block"> 
+          <div className="p-2 rounded-full border-2 border-pink-500 shadow-neonPink animate-pulse hover:scale-105 transition-all cursor-pointer">
+            <ChevronDown className="w-6 h-6 text-pink-400" />
+          </div>
+        </a>
+      </div>
     </section>
   );
 };

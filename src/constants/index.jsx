@@ -284,11 +284,12 @@ const achievements = [
 const experiences = {
   professional: [
     {
-      title: "GenAI and Prompt Engineering Training Program",
-      company: "IGDTUW",
-      duration: "June 2025 – July 2025 (6 weeks)",
+      title: "Project Admin : NeoNest",
+      company: "GirlScript Summer of Code",
+      duration: "July 2025 – Present",
       description:
-        "Built an AI News Bias Detector using StreamLit, TextBlob, Hugging Face, PyTorch and NewsAPI.",
+        "Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development.",
+      image: "gssoc.jpg",
     },
     {
       title: "Open Source Contributor",
@@ -296,7 +297,16 @@ const experiences = {
       duration: "June 2025 – August 2025",
       description:
         "Contributed frontend components, explored various projects and networked with mentors and admins.",
+      image: "ssoc.jpg",
     },
+    {
+      title: "GenAI and Prompt Engineering Training Program",
+      company: "IGDTUW",
+      duration: "June 2025 – July 2025 (6 weeks)",
+      description:
+        "Built an AI News Bias Detector using StreamLit, TextBlob, Hugging Face, PyTorch and NewsAPI.",
+      image: "genai.jpg",
+    }
   ],
   volunteer: [
     {

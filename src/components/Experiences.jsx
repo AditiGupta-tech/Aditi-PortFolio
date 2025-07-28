@@ -8,34 +8,74 @@ import { styles } from "../styles";
 
 gsap.registerPlugin(ScrollTrigger);
 
-// ExperienceCard Component
 const ExperienceCard = ({
   title,
   company,
   duration,
   description,
-  index,
   type,
+  image,
 }) => {
   const cardRef = useRef(null);
 
   const Icon =
-    type === "volunteer" ? HeartHandshake : type === "societies" ? Users : Briefcase;
+    type === "volunteer"
+      ? HeartHandshake
+      : type === "societies"
+      ? Users
+      : Briefcase;
+
+  const typeStyles = {
+    professional: {
+      border: "border-pink-400",
+      shadow: "shadow-[0_0_15px_#f472b6]",
+      hoverShadow: "hover:shadow-[0_0_30px_#f472b6]",
+      imageBorder: "border-pink-400",
+    },
+    volunteer: {
+      border: "border-cyan-400",
+      shadow: "shadow-[0_0_15px_#22d3ee]",
+      hoverShadow: "hover:shadow-[0_0_30px_#22d3ee]",
+      imageBorder: "border-cyan-400",
+    },
+    societies: {
+      border: "border-purple-400",
+      shadow: "shadow-[0_0_15px_#c084fc]",
+      hoverShadow: "hover:shadow-[0_0_30px_#c084fc]",
+      imageBorder: "border-purple-400",
+    },
+  };
+
+  const stylesByType = typeStyles[type] || typeStyles.professional;
 
   return (
     <div
       ref={cardRef}
-      className="relative group transform-style-3d transition-all duration-300"
+      className={`relative group transform-style-3d transition-all duration-300`}
     >
       <div className="absolute -top-5 left-5 z-10 w-10 h-10 rounded-full bg-[#f72585] text-black flex items-center justify-center shadow-[0_0_12px_#f72585] group-hover:scale-110 transition-transform duration-300">
         <Icon className="w-5 h-5 text-white group-hover:animate-spin-slow" />
       </div>
 
-      <div className="bg-[#1f1f2e]/60 backdrop-blur-md border border-[#f72585] rounded-2xl p-6 pl-16 shadow-[0_0_15px_#f72585] hover:shadow-[0_0_30px_#f72585] group-hover:scale-[1.035] group-hover:-translate-y-2 transition-all duration-300 relative overflow-hidden">
+      <div
+        className={`bg-[#1f1f2e]/60 backdrop-blur-md border ${stylesByType.border} rounded-2xl p-6 pl-16 ${stylesByType.shadow} ${stylesByType.hoverShadow} group-hover:scale-[1.035] group-hover:-translate-y-2 transition-all duration-300 relative overflow-hidden`}
+      >
         <div className="absolute inset-0 z-0 bg-gradient-to-r from-transparent via-white/10 to-transparent opacity-0 group-hover:opacity-10 blur-xl animate-glow-shine pointer-events-none" />
 
-        <h3 className="text-white text-xl font-semibold mb-1">{title}</h3>
-        <p className="text-neon-blue text-sm">{company}</p>
+        <div className="flex items-center justify-between mb-1">
+          <div>
+            <h3 className="text-white text-xl font-semibold">{title}</h3>
+            <p className="text-neon-blue text-sm">{company}</p>
+          </div>
+          {image && (
+            <img
+              src={image}
+              alt={company + " badge"}
+              className={`w-20 h-20 rounded-full border-[1.5px] ${stylesByType.imageBorder} object-cover`}
+            />
+          )}
+        </div>
+
         <p className="text-gray-400 text-sm italic mb-3">{duration}</p>
         <p className="text-white text-sm leading-relaxed z-10 relative">
           {description}
@@ -85,13 +125,11 @@ const ExperienceSection = ({ heading, data, type }) => {
   );
 };
 
-// Main Experiences Component
 const Experiences = () => {
   const headingRef = useRef(null);
   const paragraphRef = useRef(null);
 
   useEffect(() => {
-    // Heading animation
     if (headingRef.current) {
       gsap.fromTo(
         headingRef.current,
@@ -109,8 +147,7 @@ const Experiences = () => {
         }
       );
     }
-    
-    // Paragraph animation
+
     if (paragraphRef.current) {
       gsap.fromTo(
         paragraphRef.current,

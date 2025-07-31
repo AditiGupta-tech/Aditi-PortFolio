@@ -571,3 +571,16 @@ textarea::placeholder {
 .hover\\:animate-glow-flash:hover {
   animation: glow-flash 1s alternate infinite;
 }
+
+.perspective {
+  perspective: 1000px;
+}
+
+.rotate-x-initial {
+  transform: rotateX(40deg);
+  transform-style: preserve-3d;
+}
+
+.rotate-x-hover:hover {
+  transform: rotateX(0deg) translateY(-5px);
+}

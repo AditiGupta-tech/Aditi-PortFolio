@@ -46,7 +46,7 @@ const Card = ({ project }) => {
           {project.tech?.map((tech, i) => (
             <span
               key={i}
-              className="px-3 py-1 rounded-full text-sm font-medium text-white bg-gradient-to-r from-[#7f00ff] to-[#ff00c8] hover:scale-105 transition-transform"
+              className="px-3 py-1 text-sm font-medium rounded-full border border-[#ff2cb1] text-[#ff2cb1] bg-[#ff2cb11a] hover:shadow-[0_0_10px_#ff2cb1] transition-all duration-300"
             >
               {tech}
             </span>

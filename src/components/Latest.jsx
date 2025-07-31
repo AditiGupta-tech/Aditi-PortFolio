@@ -1,6 +1,6 @@
 import { latest } from "../constants";
 import { Megaphone, ExternalLink } from "lucide-react";
-import RepoStats from "./repoStats";
+import RepoStats from "./RepoStats";
 
 const Latest = () => {
   return (

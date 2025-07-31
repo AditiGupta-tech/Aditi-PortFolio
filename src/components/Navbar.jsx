@@ -24,14 +24,14 @@ const Navbar = () => {
     <nav
       className={`
         ${styles.paddingX}
-        w-full flex items-center py-5 fixed top-0 z-50 
+        w-full flex items-center py-3 fixed top-0 z-50 
         transition-all duration-300
         ${scrolled ? "bg-[#0a0a0a]/90 backdrop-blur-md shadow-lg border-b border-pink-500/20" : "bg-transparent"}
       `}
     >
       <div className='w-full flex justify-between items-center max-w-7xl mx-auto flex-wrap px-2 sm:px-6'>
         {/* Logo */}
-        <Link
+        {/* <Link
           to='/'
           className='flex items-center gap-2 min-w-0'
           onClick={() => {
@@ -47,7 +47,16 @@ const Navbar = () => {
           <p className='text-white text-[18px] font-bold cursor-pointer flex glow-text'>
             <span className='sm:block hidden'>Portfolio</span>
           </p>
-        </Link>
+        </Link> */}
+ 
+          <a
+            href='/AditiGupta_Resume.pdf'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='relative text-pink-400 text-xl font-bold transition-all duration-300 after:absolute after:left-1/2 after:bottom-0 after:h-[2px] after:w-0 after:-translate-x-1/2 after:bg-pink-400 hover:after:w-full after:transition-all after:duration-300 after:content-[""]'
+         >
+            Resume
+          </a>
 
         {/* Desktop Nav */}
         <ul className='list-none hidden sm:flex flex-row gap-6 sm:gap-8'>
@@ -71,7 +80,7 @@ const Navbar = () => {
         <div className='sm:hidden flex flex-1 justify-end items-center relative'>
           <button
             onClick={() => setToggle(!toggle)}
-            className='p-1 rounded border border-white/10 shadow-md hover:shadow-pink-500/40 transition'
+            className='p-1 rounded border rounded-full border-white/10 shadow-md hover:shadow-pink-500/40 transition'
           >
             {toggle ? (
               <X className='w-7 h-7 text-white' />
@@ -84,7 +93,7 @@ const Navbar = () => {
           {toggle && (
             <div
               className={`
-                absolute top-14 right-0 w-[200px] bg-[#0d0d0d]/95 backdrop-blur-lg
+                fixed top-14 right-0 w-[200px] bg-[#0d0d0d]/95 backdrop-blur-lg
                 border border-pink-500/20 rounded-xl shadow-[0_0_12px_#ec4899]
                 py-5 px-6 z-50 animate-fade-in
               `}

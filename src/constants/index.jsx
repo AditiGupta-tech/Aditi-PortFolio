@@ -130,6 +130,7 @@ const projects = [
       "MongoDB",
       "JSONWebToken",
       "BcryptJS",
+      "Render",
     ],
     code: "https://github.com/AditiGupta-tech/Zeen",
     demo: "https://zeen-dyslexia.onrender.com/",
@@ -152,6 +153,7 @@ const projects = [
       "MongoDB",
       "JSONWebToken",
       "BcryptJS",
+      "Vercel",
     ],
     code: "https://github.com/AditiGupta-tech/neonest",
     demo: "https://youtu.be/YGtAwGaNsEE",
@@ -357,8 +359,7 @@ const experiences = {
 };
 
 const latest = {
-  title: "🚀 Project Admin, GSSoC'25",
-  message: "Check out NeoNest: my open-source project under GSSoC'25. Let's build something amazing and impactful together!",
+  title: "🚀 Project Admin: NeoNest, GSSoC'25",
   link: "https://github.com/AditiGupta-tech/neonest",
   linkText: "Contribute Now",
 };

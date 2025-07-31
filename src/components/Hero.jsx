@@ -61,7 +61,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
           >
-            <h1 className={`${styles.heroHeadText} text-white`}>
+            <h3 className={`${styles.heroHeadText} text-white`}>
               Hi, I'm{" "}
               <span className="relative inline-block group text-pink-500 hover:text-white duration-300 transition-all cursor-pointer">
                 <span className="bolt-strike-hover z-10 relative">{glitchName}</span>
@@ -77,7 +77,7 @@ const Hero = () => {
                   />
                 </svg>
               </span>
-            </h1>
+            </h3>
 
             <div className="h-[2px] w-[120px] mt-2 bg-gradient-to-r from-pink-500 to-cyan-400 animate-glow" />
 
@@ -104,14 +104,23 @@ const Hero = () => {
       </div>
 
       <div className="flex flex-col items-center justify-end gap-5"> 
-        <Latest />
 
-        <a href="#about" className="block"> 
-          <div className="p-2 rounded-full border-2 border-pink-500 shadow-neonPink animate-pulse hover:scale-105 transition-all cursor-pointer">
-            <ChevronDown className="w-6 h-6 text-pink-400" />
-          </div>
-        </a>
-      </div>
+  <motion.div
+    initial={{ opacity: 0, y: 20 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1.2, delay: 0.4 }}
+    className="w-full"
+  >
+    <Latest />
+  </motion.div>
+
+  <a href="#about" className="block"> 
+    <div className="p-2 rounded-full border-2 border-pink-500 shadow-neonPink animate-pulse hover:scale-105 transition-all cursor-pointer">
+      <ChevronDown className="w-6 h-6 text-pink-400" />
+    </div>
+  </a>
+</div>
+
     </section>
   );
 };

@@ -5,19 +5,25 @@ export default function RepoStats() {
   const [display, setDisplay] = useState({ stars: 0, forks: 0, issues: 0 });
 
   useEffect(() => {
-    const fetchStats = async () => {
-      try {
-        const res = await fetch("https://api.github.com/repos/AditiGupta-tech/neonest");
-        const data = await res.json();
-        setStats({
-          stars: data.stargazers_count,
-          forks: data.forks_count,
-          issues: data.open_issues_count - 5,
-        });
-      } catch (err) {
-        console.error("❌ GitHub API fetch failed:", err);
-      }
-    };
+   const fetchStats = async () => {
+  try {
+    const resRepo = await fetch("https://api.github.com/repos/AditiGupta-tech/neonest");
+    const repoData = await resRepo.json();
+
+    const resIssues = await fetch(
+      "https://api.github.com/search/issues?q=repo:AditiGupta-tech/neonest+type:issue+state:open"
+    );
+    const issuesData = await resIssues.json();
+
+    setStats({
+      stars: repoData.stargazers_count,
+      forks: repoData.forks_count,
+      issues: issuesData.total_count, 
+    });
+  } catch (err) {
+    console.error("❌ GitHub API fetch failed:", err);
+  }
+};
     fetchStats();
   }, []);
 

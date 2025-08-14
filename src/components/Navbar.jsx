@@ -93,7 +93,7 @@ const Navbar = () => {
           {toggle && (
             <div
               className={`
-                fixed top-14 right-0 w-[200px] bg-[#0d0d0d]/95 backdrop-blur-lg
+                fixed top-14 right-5 w-[200px] bg-[#0d0d0d]/95 backdrop-blur-lg
                 border border-pink-500/20 rounded-xl shadow-[0_0_12px_#ec4899]
                 py-5 px-6 z-50 animate-fade-in
               `}

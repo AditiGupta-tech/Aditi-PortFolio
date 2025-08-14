@@ -18,7 +18,7 @@ const useGsap = (elementRef, animation, delay = 0) => {
           delay,
           scrollTrigger: {
             trigger: elementRef.current,
-            start: "top 85%",
+            start: "top 95%",
             toggleActions: "play none none reverse",
           },
         }
@@ -61,7 +61,7 @@ const Projects = () => {
               ease: "power2.out",
               scrollTrigger: {
                 trigger: paragraphRef.current,
-                start: "top 85%",
+                start: "top 95%",
                 toggleActions: "play none none reverse",
               },
             }

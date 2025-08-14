@@ -59,7 +59,7 @@ const Navbar = () => {
           </a>
 
         {/* Desktop Nav */}
-        <ul className='list-none hidden sm:flex flex-row gap-6 sm:gap-8'>
+        <ul className='list-none hidden lg:flex flex-row gap-6 lg:gap-8'>
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -77,7 +77,7 @@ const Navbar = () => {
         </ul>
 
         {/* Mobile Nav Toggle */}
-        <div className='sm:hidden flex flex-1 justify-end items-center relative'>
+        <div className='lg:hidden flex flex-1 justify-end items-center relative'>
           <button
             onClick={() => setToggle(!toggle)}
             className='p-1 rounded border rounded-full border-white/10 shadow-md hover:shadow-pink-500/40 transition'

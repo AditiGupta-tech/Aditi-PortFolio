@@ -267,7 +267,8 @@ const achievements = [
     name: "Participant - AlgoVerse'25, HWI | Microsoft",
     description: (
       <>
-        <span className="font-bold text-blue-400">Track: SDI002</span> <br />
+        <span className="font-bold text-blue-400">AI/ML: Problem Statement 1</span> <br />
+        <span className="font-bold text-blue-400">Lack of accessibility for differently abled</span> <br />
         Built a full stack website support for children suffering from{" "}
         <span className="underline underline-offset-2 text-purple-500 font-medium">
           dyslexia and related issues
@@ -350,7 +351,7 @@ const experiences = {
         "Managing social media engagement and content flow for HackClub’s events.",
     },
     {
-      title: "Debate & GD Member",
+      title: "GD Circle Member",
       company: "BHAV, IGDTUW",
       duration: "Sep 2024 – Present",
       description:

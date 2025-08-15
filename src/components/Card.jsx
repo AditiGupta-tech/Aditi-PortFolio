@@ -133,7 +133,7 @@ const Card = ({ project }) => {
         </div>
 
         {/* Dots */}
-        <div className="flex gap-2 mt-3 z-10">
+        <div className="flex gap-2 mt-3 z-10 dots-hidden">
           {screenshots.map((_, index) => (
             <div
               key={index}

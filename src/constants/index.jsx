@@ -30,89 +30,90 @@ const services = [
 ];
 
 const techCategories = [
-  {
-    title: "Languages",
-    icon: "Laptop", 
-    color: "#ff007f",
-    type: "tech",
-    items: [
-      { name: "C", icon: "Code", proficiency: 90 },
-      { name: "C++", icon: "TbBrandCpp", proficiency: 95 },
-      { name: "Python", icon: "FaPython", proficiency: 75 },
-      { name: "SQL", icon: "TbSql", proficiency: 75 },
-      { name: "JavaScript", icon: "IoLogoJavascript", proficiency: 85 },
-      { name: "TypeScript", icon: "SiTypescript", proficiency: 60 },
-    ],
-  },
-  {
-    title: "Frontend Development",
-    icon: "Palette", 
-    color: "#00fff7",
-    type: "tech",
-    items: [
-      { name: "HTML5", icon: "FaHtml5", proficiency: 98 },
-      { name: "CSS3", icon: "FaCss3Alt", proficiency: 96 },
-      { name: "Tailwind CSS", icon: "SiTailwindcss", proficiency: 97 },
-      { name: "React.js", icon: "FaReact", proficiency: 92 },
-      { name: "Next.js", icon: "SiNextdotjs", proficiency: 95 },
-    ],
-  },
-  {
-    title: "Backend Development",
-    icon: "Settings", 
-    color: "#50fa7b",
-    type: "tech",
-    items: [
-      { name: "Node.js", icon: "FaNodeJs", proficiency: 90 },
-      { name: "Express.js", icon: "SiExpress", proficiency: 80 },
-      { name: "ThunderClient", icon: "BsThunderbolt", proficiency: 95 },
-    ],
-  },
-  {
-    title: "Databases",
-    icon: "Database", 
-    color: "#ffc107",
-    type: "tech",
-    items: [
-      { name: "MySQL", icon: "DiMysql", proficiency: 75 },
-      { name: "MongoDB", icon: "DiMongodb", proficiency: 90 },
-    ],
-  },
-  {
-    title: "Tools",
-    icon: "Hammer", 
-    color: "#9933ff",
-    type: "tech",
-    items: [
-      { name: "Visual Studio Code", icon: "SiVsco", proficiency: 98 },
-      { name: "Figma", icon: "SiFigma", proficiency: 90 },
-      { name: "Canva", icon: "SiCanva", proficiency: 95 },
-    ],
-  },
-  {
-    title: "DevOps",
-    icon: "Workflow", 
-    color: "#e34c26",
-    type: "tech",
-    items: [
-      { name: "Git", icon: "FaGitAlt", proficiency: 80 },
-      { name: "GitHub", icon: "FaGithub", proficiency: 90 },
-    ],
-  },
-  {
-    title: "Soft Skills",
-    icon: "Usercheck", 
-    color: "#F472B6",
-    type: "soft",
-    items: [
-  { name: "Communication", icon: "MessageSquare", description: "Expressing my thoughts better", proficiency: 93 },
-  { name: "Leadership", icon: "Users", description: "Growing by leading, guiding and owning team outcomes", proficiency: 95 },
-  { name: "Adaptability", icon: "RefreshCw", description: "Thrived the industry through change", proficiency: 90 },
-  { name: "Quick Learner", icon: "Bolt", description: "Learning and adapting to tech at pace", proficiency: 85 },
-  { name: "Networking", icon: "Share2", description: "Collaborating with like-minded people", proficiency: 90 },
-  { name: "Time Management", icon: "Clock", description: "Balancing chaos with calm execution", proficiency: 88 },
-],
-  },
+  {
+    title: "Languages",
+    icon: "Laptop",
+    color: "#ff007f",
+    type: "tech",
+    items: [
+      { name: "C", icon: "Code", proficiency: 90 },
+      { name: "C++", icon: "TbBrandCpp", proficiency: 95 },
+      { name: "Python", icon: "FaPython", proficiency: 75 },
+      { name: "SQL", icon: "TbSql", proficiency: 75 },
+      { name: "JavaScript", icon: "IoLogoJavascript", proficiency: 85 },
+      { name: "TypeScript", icon: "SiTypescript", proficiency: 60 },
+    ],
+  },
+  {
+    title: "Frontend Development",
+    icon: "Palette",
+    color: "#00fff7",
+    type: "tech",
+    items: [
+      { name: "HTML5", icon: "FaHtml5", proficiency: 98 },
+      { name: "CSS3", icon: "FaCss3Alt", proficiency: 96 },
+      { name: "Tailwind CSS", icon: "SiTailwindcss", proficiency: 97 },
+      { name: "GSAP", icon: "FaMagic", proficiency: 70 },
+      { name: "React.js", icon: "FaReact", proficiency: 92 },
+      { name: "Next.js", icon: "SiNextdotjs", proficiency: 95 },
+    ],
+  },
+  {
+    title: "Backend Development",
+    icon: "Settings",
+    color: "#50fa7b",
+    type: "tech",
+    items: [
+      { name: "Node.js", icon: "FaNodeJs", proficiency: 90 },
+      { name: "Express.js", icon: "SiExpress", proficiency: 80 },
+      { name: "ThunderClient", icon: "BsThunderbolt", proficiency: 95 },
+    ],
+  },
+  {
+    title: "Databases",
+    icon: "Database",
+    color: "#ffc107",
+    type: "tech",
+    items: [
+      { name: "MySQL", icon: "DiMysql", proficiency: 75 },
+      { name: "MongoDB", icon: "DiMongodb", proficiency: 90 },
+    ],
+  },
+  {
+    title: "Tools",
+    icon: "Hammer",
+    color: "#9933ff",
+    type: "tech",
+    items: [
+      { name: "Visual Studio Code", icon: "SiVsco", proficiency: 98 },
+      { name: "Figma", icon: "SiFigma", proficiency: 90 },
+      { name: "Canva", icon: "SiCanva", proficiency: 95 },
+    ],
+  },
+  {
+    title: "DevOps",
+    icon: "Workflow",
+    color: "#e34c26",
+    type: "tech",
+    items: [
+      { name: "Git", icon: "FaGitAlt", proficiency: 80 },
+      { name: "GitHub", icon: "FaGithub", proficiency: 90 },
+    ],
+  },
+  {
+    title: "Soft Skills",
+    icon: "Usercheck",
+    color: "#F472B6",
+    type: "soft",
+    items: [
+      { name: "Communication", icon: "MessageSquare", description: "Expressing my thoughts better", proficiency: 93 },
+      { name: "Leadership", icon: "Users", description: "Growing by leading, guiding and owning team outcomes", proficiency: 95 },
+      { name: "Adaptability", icon: "RefreshCw", description: "Thrived the industry through change", proficiency: 90 },
+      { name: "Quick Learner", icon: "Bolt", description: "Learning and adapting to tech at pace", proficiency: 85 },
+      { name: "Networking", icon: "Share2", description: "Collaborating with like-minded people", proficiency: 90 },
+      { name: "Time Management", icon: "Clock", description: "Balancing chaos with calm execution", proficiency: 88 },
+    ],
+  },
 ];
 
 const projects = [
@@ -138,9 +139,9 @@ const projects = [
     demo: "https://zeen-dyslexia.onrender.com/",
     live: "https://zeen-dyslexia.onrender.com/",
     screenshots: [
-      "/Zeen/1.png", "/Zeen/2.png", "/Zeen/3.png", "/Zeen/4.png", "/Zeen/5.png", "/Zeen/6.png", 
-      "/Zeen/7.png", "/Zeen/8.png", "/Zeen/9.png", "/Zeen/10.png", "/Zeen/11.png", "/Zeen/12.png", "/Zeen/13.png", "/Zeen/14.png", "/Zeen/15.png", 
-      "/Zeen/16.png", "/Zeen/17.png", "/Zeen/18.png", "/Zeen/19.png", "/Zeen/20.png", "/Zeen/21.png", "/Zeen/22.png", "/Zeen/23.png", "/Zeen/24.png", "/Zeen/25.png", "/Zeen/26.png", 
+      "/Zeen/1.png", "/Zeen/2.png", "/Zeen/3.png", "/Zeen/4.png", "/Zeen/5.png", "/Zeen/6.png",
+      "/Zeen/7.png", "/Zeen/8.png", "/Zeen/9.png", "/Zeen/10.png", "/Zeen/11.png", "/Zeen/12.png", "/Zeen/13.png", "/Zeen/14.png", "/Zeen/15.png",
+      "/Zeen/16.png", "/Zeen/17.png", "/Zeen/18.png", "/Zeen/19.png", "/Zeen/20.png", "/Zeen/21.png", "/Zeen/22.png", "/Zeen/23.png", "/Zeen/24.png", "/Zeen/25.png", "/Zeen/26.png",
       "/Zeen/27.png", "/Zeen/28.png", "/Zeen/29.png", "/Zeen/30.png",
     ],
   },
@@ -160,8 +161,8 @@ const projects = [
     code: "https://github.com/AditiGupta-tech/neonest",
     demo: "https://youtu.be/YGtAwGaNsEE",
     live: "https://neonest-babycare.vercel.app/",
-    screenshots: ["/Neo/1.png", "/Neo/2.png", "/Neo/3.png", "/Neo/4.png", "/Neo/5.png", "/Neo/6.png", 
-      "/Neo/7.png", "/Neo/8.png", "/Neo/9.png", "/Neo/10.png", "/Neo/11.png", "/Neo/12.png", "/Neo/13.png", "/Neo/14.png", "/Neo/15.png", 
+    screenshots: ["/Neo/1.png", "/Neo/2.png", "/Neo/3.png", "/Neo/4.png", "/Neo/5.png", "/Neo/6.png",
+      "/Neo/7.png", "/Neo/8.png", "/Neo/9.png", "/Neo/10.png", "/Neo/11.png", "/Neo/12.png", "/Neo/13.png", "/Neo/14.png", "/Neo/15.png",
       "/Neo/16.png", "/Neo/17.png", "/Neo/18.png", "/Neo/19.png", "/Neo/20.png", "/Neo/21.png",],
   },
   {
@@ -172,8 +173,8 @@ const projects = [
     code: "https://youtu.be/ifYxC-juFEY",
     demo: "https://youtu.be/ifYxC-juFEY",
     live: "https://youtu.be/ifYxC-juFEY",
-    screenshots: ["/Medi/1.png", "/Medi/2.png", "/Medi/3.png", "/Medi/4.png", "/Medi/5.png", "/Medi/6.png", 
-      "/Medi/7.png", "/Medi/8.png", "/Medi/9.png", "/Medi/10.png", "/Medi/11.png", "/Medi/12.png", "/Medi/13.png", "/Medi/14.png", "/Medi/15.png", 
+    screenshots: ["/Medi/1.png", "/Medi/2.png", "/Medi/3.png", "/Medi/4.png", "/Medi/5.png", "/Medi/6.png",
+      "/Medi/7.png", "/Medi/8.png", "/Medi/9.png", "/Medi/10.png", "/Medi/11.png", "/Medi/12.png", "/Medi/13.png", "/Medi/14.png", "/Medi/15.png",
       "/Medi/16.png", "/Medi/17.png",],
   },
 ];

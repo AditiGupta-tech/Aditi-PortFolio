@@ -41,11 +41,11 @@ const ClientCard = () => {
         <div className="w-6 bg-white rounded-xl self-stretch"></div>
         <div className="text-white text-sm sm:text-base space-y-3">
           <p className="text-lg">
-            I developed the S.G. Foods website from the ground up, designing and implementing a modern, fully responsive frontend using the latest web technologies. The site features a clean, user-friendly interface and smooth animations. I ensured that every section was well-structured, visually appealing, and consistent with the brand identity, fulfilling the expectations of client.
-          </p>
+  I developed the S.G. Foods website from scratch, building a modern and responsive frontend with smooth animations and a clean, user-friendly design that meets client expectations.
+</p>
 
           <p className="text-lg mb-4">
-            Beyond coding, this project gave me valuable exposure to real-world development workflows. I gained hands-on experience in purchasing domains, setting up hosting, and deploying a live website. I also learned the importance of professional client communication, including understanding requirements, providing updates, and incorporating feedback efficiently. Managing timelines, coordinating features, and ensuring a polished final product strengthened my project management and collaborative skills, giving me a complete end-to-end understanding of delivering a production-ready website.
+            Beyond coding, this project gave me valuable exposure to real-world development workflows like purchasing domains, setting up hosting, and deploying a live website. I gained skills professional client communication, including understanding requirements, providing updates, and incorporating feedback efficiently too. 
           </p>
         </div>
       </div>
@@ -190,3 +190,8 @@ const Client = () => {
 };
 
 export default SectionWrapper(Client, "client");
+
+
+
+
+// Managing timelines, coordinating features, and ensuring a polished final product strengthened my project management and collaborative skills, giving me a complete end-to-end understanding of delivering a production-ready website.

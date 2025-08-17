@@ -11,6 +11,7 @@ import {
   Achievements,
   Experiences,
   Footer,
+  Client
 } from "./components";
 
 const App = () => {
@@ -86,6 +87,7 @@ const App = () => {
       <Hero />
       <About />
       <Skills />
+      <Client/> 
       <Projects />
       <Achievements />
       <Experiences />

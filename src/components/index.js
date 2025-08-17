@@ -10,6 +10,7 @@ import Contact from "./Contact";
 import CanvasLoader from "./Loader";
 import Footer from "./Footer";
 import NeonInteractiveBG from "./NeonBG";
+import Client from './Client';
 
 export {
   NeonInteractiveBG,
@@ -17,6 +18,7 @@ export {
   Navbar,
   About,
   Skills,
+  Client,
   Projects,
   Achievements,
   Experiences,

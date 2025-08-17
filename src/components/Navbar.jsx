@@ -23,7 +23,6 @@ const Navbar = () => {
   return (
     <nav
       className={`
-        ${styles.paddingX}
         w-full flex items-center py-3 fixed top-0 z-50 
         transition-all duration-300
         ${scrolled ? "bg-[#0a0a0a]/90 backdrop-blur-md shadow-lg border-b border-pink-500/20" : "bg-transparent"}
@@ -59,7 +58,7 @@ const Navbar = () => {
           </a>
 
         {/* Desktop Nav */}
-        <ul className='list-none hidden lg:flex flex-row gap-6 lg:gap-8'>
+        <ul className='list-none hidden lg:flex flex-row gap-6 lg:gap-2'>
           {navLinks.map((nav) => (
             <li
               key={nav.id}

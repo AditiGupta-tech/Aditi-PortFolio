@@ -178,8 +178,7 @@ const Client = () => {
             ref={paragraphRef}
             className="mt-3 text-secondary text-[18px] max-w-4xl leading-[30px] text-center"
           >
-            "Beyond personal projects, these experiences gave me a taste of real-world
-            collaboration, leadership, and impact, giving me the taste of how tech works and the demand for skill."
+            "Beyond personal projects, these experiences gave me a taste of how technology functions and delivers impact in real-world applications."
           </p>
         </div>
       </div>

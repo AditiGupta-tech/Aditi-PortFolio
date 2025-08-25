@@ -34,18 +34,18 @@ const ClientCard = () => {
       className="bg-[#1f1f2e]/60 mb-6 backdrop-blur-md border border-pink-400 rounded-2xl p-6 sm:p-8 max-w-8xl mx-auto shadow-[0_0_10px_#f472b6] hover:shadow-[0_0_15px_#f472b6] transition-all duration-300"
     >
       <h3 className="text-center text-2xl sm:text-3xl font-bold text-gradient mb-4 bg-gradient-to-r from-fuchsia-400 to-cyan-400 bg-clip-text text-transparent animate-glow-flash">
-        S.G. Foods Website
+        Developer and Maintainer | S.G. Foods
       </h3>
 
       <div className="flex items-start space-x-4 sm:space-x-6 mb-6">
-        <div className="w-6 bg-white rounded-xl self-stretch"></div>
+        <div className="w-3 bg-white rounded-xl self-stretch"></div>
         <div className="text-white text-sm sm:text-base space-y-3">
           <p className="text-lg">
   I developed the S.G. Foods website from scratch, building a modern and responsive frontend with smooth animations and a clean, user-friendly design that meets client expectations.
 </p>
 
           <p className="text-lg mb-4">
-            Beyond coding, this project gave me valuable exposure to real-world development workflows like purchasing domains, setting up hosting, and deploying a live website. I gained skills professional client communication, including understanding requirements, providing updates, and incorporating feedback efficiently too. 
+            Beyond coding, this project gave me valuable exposure to real-world development workflows like purchasing domains, setting up hosting and deploying a live website. I gained professional skills such as client communication, understanding requirements, providing updates and incorporating feedback efficiently. 
           </p>
         </div>
       </div>
@@ -74,15 +74,15 @@ const ClientCard = () => {
         <li className="flex items-center">
           <span className="text-pink-400 mr-2">•</span>
           <span className="flex items-center">
-            <span className="text-pink-400 font-medium px-1">Testimonial Doc:</span>
+            <span className="text-pink-400 font-medium px-1">Official Testimonial:</span>
             <a
-              href="https://drive.google.com/file/d/1IDhR5DtMjgkXdgCOhkbpIfLBipDia1Md/view?usp=drivesdk"
+              href="/sgf-testimonial.pdf"
               className="relative overflow-hidden text-cyan-400 underline px-2 py-1 transition-colors duration-500 ease-out hover:text-white"
               target="_blank"
               rel="noopener noreferrer"
             >
               <span className="absolute top-0 left-0 w-0 h-full bg-cyan-400 transition-all duration-500 ease-out hover:w-full -z-10"></span>
-              sgfoods-testimonial.pdf
+              S.G. Foods Official Testimonial
             </a>
           </span>
         </li>
@@ -95,9 +95,8 @@ const ClientCard = () => {
             <FaQuoteLeft className="text-3xl" />
           </div>
 
-          <p className="text-white text-sm sm:text-md leading-relaxed italic mb-4">
-            "Aditi built our website from scratch and delivered it ahead of schedule. The design is clean, well-structured, and truly represents our work. She understood our requirements in detail and also suggested valuable ideas that improved the site further. The implementation was efficient, creative, and technically sound. I am fully satisfied with the outcome, the process was smooth, clear and professional throughout, demonstrating great technical skills and professionalism."
-          </p>
+          <p className="text-white text-md sm:text-md leading-relaxed italic mb-4">
+           "Aditi built our website from scratch and delivered it ahead of schedule. The design is clean, well-structured and truly represents our work. Beyond the initial development, Aditi continues to collaborate with us as the website’s maintainer, ensuring it stays updated, secure and optimized with new features and improvements. Her proactive approach and technical expertise have made her an essential part of our ongoing work and we are grateful to have her as a trusted partner." </p>
           <div className="text-white/80 font-bold text-sm sm:text-base italic">
             Mr. Sparsh Goyal, Owner
           </div>

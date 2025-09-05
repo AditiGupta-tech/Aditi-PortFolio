@@ -7,7 +7,7 @@ import {
 const navLinks = [
   { id: "about", title: "About" },
   { id: "skills", title: "Skills" },
-  { id: "client", title: "Client Work" },
+  // { id: "client", title: "Client Work" },
   { id: "projects", title: "Projects" },
   { id: "achievements", title: "Achievements" },
   { id: "experiences", title: "Experiences" },

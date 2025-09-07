@@ -180,6 +180,29 @@ const projects = [
 ];
 
 const achievements = [
+    {
+    name: "Top 10 - UX Voyage, NSUT",
+    description: (
+      <>
+        <span className="font-bold text-blue-400">Problem Statement 1</span> <br />
+        <span className="font-bold text-blue-400">The Forgotten Tech: Designing for the digitally left behind.</span> <br />
+        Built an app prototype for 
+        {" "}
+        <span className="text-yellow-400 font-semibold underline underline-offset-2"> Sugam Sahayak
+        </span>{" "} 
+        using <span className="text-pink-400 font-bold">Figma</span>. <br />
+        Our team qualified as{" "}
+        <span className="text-green-400 font-bold">Top 10</span> teams in the finale.
+      </>
+    ),
+    tags: [
+      { name: "UXVoyage", color: "text-pink-400 border-pink-400" },
+      { name: "UI/UX", color: "text-yellow-400 border-yellow-400" },
+      { name: "Figma", color: "text-yellow-400 border-yellow-400" },
+      { name: "TeamUxxelerate", color: "text-yellow-400 border-yellow-400" },
+    ],
+    image: "/images/uxv.png",
+  },
   {
     name: "Finalist - Innovate4Humanity'25, NSUT",
     description: (
@@ -189,7 +212,7 @@ const achievements = [
           hospital management app prototype
         </span>{" "}
         using <span className="text-pink-400 font-bold">Figma</span>. <br />
-        Secured a place amongst{" "}
+        Our team emerged as finalist by earning a position amongst{" "}
         <span className="text-green-400 font-bold">Top 36</span> teams.
       </>
     ),
@@ -210,7 +233,7 @@ const achievements = [
           jobs and internships
         </span>{" "}
         along with resources. <br />
-        Placed in{" "}
+        With a massive competition, our team won a spot in{" "}
         <span className="text-green-400 font-bold">Top 500</span> out of{" "}
         <span className="text-pink-400 font-bold">25,128</span> registrations.
       </>
@@ -233,7 +256,7 @@ const achievements = [
           waste management at source
         </span>{" "}
         with AI-powered waste scanner and scrap dealings. <br />
-        Achieved{" "}
+        After competing with 1000+ teams, we finally secured a place amongst{" "}
         <span className="text-green-400 font-bold">Top 33</span> rank in track.
       </>
     ),
@@ -332,33 +355,26 @@ const experiences = {
   ],
   societies: [
     {
-      title: "Web Dev Club Member",
+      title: "Web Dev Club Core",
       company: "Microsoft Student Chapter, IGDTUW",
       duration: "July 2025 – Present",
       description:
         "Polishing the official website with engaging updates and UI enhancements.",
     },
     {
-      title: "Content Team",
-      company: "Assetmerkle, IGDTUW",
+      title: "Content Team Core",
+      company: "Assetmerkle and AM Developers Community, IGDTUW",
       duration: "Sep 2024 – Present",
       description:
         "Created content for Twitter, LinkedIn, Instagram. Currently leading the AM Dev Community content team.",
     },
     {
-      title: "Social Media Member",
+      title: "Social Media Core",
       company: "HackClub, IGDTUW",
       duration: "Dec 2024 – Present",
       description:
         "Managing social media engagement and content flow for HackClub’s events.",
-    },
-    {
-      title: "GD Circle Member",
-      company: "BHAV, IGDTUW",
-      duration: "Sep 2024 – Present",
-      description:
-        "Sharpening communication and articulation through regular debates and discussions.",
-    },
+    }
   ],
 };
 

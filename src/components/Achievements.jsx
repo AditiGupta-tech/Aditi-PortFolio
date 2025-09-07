@@ -233,7 +233,7 @@ const Achievements = () => {
           ref={paragraphRef}
           className="mt-3 text-secondary text-[18px] max-w-4xl leading-[30px] text-center"
         >
-          “Until the spotlight hits, I’m building, learning, and showing up. The wins will come — I’m here for the long haul."
+          “Until the spotlight hits, I’m building, learning, and showing up. The wins will come - I’m here for the long haul."
         </p>
       </div>
 

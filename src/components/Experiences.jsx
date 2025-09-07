@@ -189,7 +189,7 @@ const Experiences = () => {
             className="mt-3 text-secondary text-[18px] max-w-4xl leading-[30px] text-center"
           >
             "Beyond the code, these experiences gave me a taste of real-world
-            collaboration, leadership, and impact — and showed me how powerful
+            collaboration, leadership, and impact - and showed me how powerful
             tech becomes when it meets people and purpose."
           </p>
         </div>

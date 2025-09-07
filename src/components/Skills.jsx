@@ -244,7 +244,7 @@ const Skills = () => {
           ref={paragraphRef}
           className="mt-3 text-secondary text-[18px] max-w-4xl leading-[30px] text-center"
         >
-          "I’ve explored, broken, and built with these cutting edge technologies — they’re not just tools, they’re my creative playground."
+          "I’ve explored, broken, and built with these cutting edge technologies - they’re not just tools, they’re my creative playground."
         </p>
       </div>
       </div>

@@ -135,7 +135,7 @@ const About = () => {
             ref={paragraphRef}
             className="text-secondary text-[17px] leading-[30px] tracking-wide"
           >
-            👩‍💻 I’m a Computer Science undergrad driven by curiosity and creative chaos. Whether it's building sleek UIs, architecting scalable apps, or battling bugs at 2 AM — I love bringing ideas to life.
+            👩‍💻 I’m a Computer Science undergrad driven by curiosity and creative chaos. Whether it's building sleek UIs, architecting scalable apps, or battling bugs at 2 AM, I love bringing ideas to life.
             <br /><br />
             ⚡ Hackathons, open-source, and real-world problem-solving excite me. Always up to collaborate, innovate, and ship bold things!
           </p>

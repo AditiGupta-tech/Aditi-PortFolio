@@ -95,7 +95,7 @@ const Projects = () => {
           ref={paragraphRef}
           className="mt-3 text-secondary text-[18px] max-w-4xl leading-[30px] text-center"
         >
-         "These projects reflect my drive to engineer smart, real-world solutions using technology as a tool for innovation and accessibility — not just code, but impact."
+         "These projects reflect my drive to engineer smart, real-world solutions using technology as a tool for innovation and accessibility - not just code, but impact."
         </p>
       </div>
       </div>

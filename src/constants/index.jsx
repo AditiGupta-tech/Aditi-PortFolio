@@ -166,17 +166,27 @@ const projects = [
       "/Neo/16.png", "/Neo/17.png", "/Neo/18.png", "/Neo/19.png", "/Neo/20.png", "/Neo/21.png",],
   },
   {
-    title: "MediSync",
+    title: "AI News Bias Detector (Internship Project)",
     description:
-      "A hospital management app solving overcrowding, mismanagement and communication gaps with AI-powered report summaries, doctor trackings and smart appointments.",
-    tech: ["Figma"],
-    code: "https://youtu.be/ifYxC-juFEY",
-    demo: "https://youtu.be/ifYxC-juFEY",
-    live: "https://youtu.be/ifYxC-juFEY",
-    screenshots: ["/Medi/1.png", "/Medi/2.png", "/Medi/3.png", "/Medi/4.png", "/Medi/5.png", "/Medi/6.png",
-      "/Medi/7.png", "/Medi/8.png", "/Medi/9.png", "/Medi/10.png", "/Medi/11.png", "/Medi/12.png", "/Medi/13.png", "/Medi/14.png", "/Medi/15.png",
-      "/Medi/16.png", "/Medi/17.png",],
+      "An AI-powered tool that fetches real-time news via NewsAPI, detects political bias using BERT and keyword matching, and evaluates sentiment/objectivity with TextBlob. Helps users understand media bias and form informed opinions.",
+    tech: ["Python", "BERT transformer", "Streamlit", "TextBlob", "PyTorch", "News API", "Hugging Face Transformers"],
+    code: "https://github.com/AditiGupta-tech/news-bias-detector",
+    demo: "https://aditigupta-tech-ai-news-bias-detector.streamlit.app/",
+    live: "https://aditigupta-tech-ai-news-bias-detector.streamlit.app/",
+    screenshots: ["/ainbd/1.png", "/ainbd/2.png", "/ainbd/3.png", "/ainbd/4.png", "/ainbd/5.png",],
   },
+  // {
+  //   title: "MediSync",
+  //   description:
+  //     "A hospital management app solving overcrowding, mismanagement and communication gaps with AI-powered report summaries, doctor trackings and smart appointments.",
+  //   tech: ["Figma"],
+  //   code: "https://youtu.be/ifYxC-juFEY",
+  //   demo: "https://youtu.be/ifYxC-juFEY",
+  //   live: "https://youtu.be/ifYxC-juFEY",
+  //   screenshots: ["/Medi/1.png", "/Medi/2.png", "/Medi/3.png", "/Medi/4.png", "/Medi/5.png", "/Medi/6.png",
+  //     "/Medi/7.png", "/Medi/8.png", "/Medi/9.png", "/Medi/10.png", "/Medi/11.png", "/Medi/12.png", "/Medi/13.png", "/Medi/14.png", "/Medi/15.png",
+  //     "/Medi/16.png", "/Medi/17.png",],
+  // },
 ];
 
 const achievements = [

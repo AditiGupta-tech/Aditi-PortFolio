@@ -103,7 +103,7 @@ const Card = ({ project }) => {
         <div className="absolute inset-0 blur-3xl opacity-20 bg-gradient-to-br from-[#ff00c8] via-transparent to-[#7f00ff] rounded-3xl pointer-events-none" />
 
         {/* Carousel */}
-        <div className="relative w-full h-[250px] rounded-xl overflow-hidden border border-white/10 z-10 shadow-[0_0_25px_#ff00c87a] bg-[#ffffff06] backdrop-blur-md">
+        <div className="relative w-full h-[350px] rounded-xl overflow-hidden border border-white/10 z-10 shadow-[0_0_25px_#ff00c87a] bg-[#ffffff06] backdrop-blur-md">
           <AnimatePresence mode="wait">
             <motion.img
               key={screenshots[currentImg]}

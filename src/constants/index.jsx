@@ -211,7 +211,7 @@ const achievements = [
       { name: "Figma", color: "text-yellow-400 border-yellow-400" },
       { name: "TeamUxxelerate", color: "text-yellow-400 border-yellow-400" },
     ],
-    image: "/images/uxv.png",
+    image: "/uxvoyage.png",
   },
   {
     name: "Finalist - Innovate4Humanity'25, NSUT",

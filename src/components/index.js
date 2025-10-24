@@ -11,6 +11,7 @@ import CanvasLoader from "./Loader";
 import Footer from "./Footer";
 import NeonInteractiveBG from "./NeonBG";
 import Client from './Client';
+// import OpenSource from './OpenSource';
 
 export {
   NeonInteractiveBG,
@@ -21,6 +22,7 @@ export {
   Client,
   Projects,
   Achievements,
+  // OpenSource,
   Experiences,
   Contact,
   CanvasLoader,

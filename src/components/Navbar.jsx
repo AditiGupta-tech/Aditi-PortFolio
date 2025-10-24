@@ -49,7 +49,7 @@ const Navbar = () => {
         </Link> */}
  
           <a
-            href='/AditiGupta_Resume.pdf'
+            href='/AditiGupta_ResumeLatest.pdf'
             target='_blank'
             rel='noopener noreferrer'
             className='relative text-pink-400 text-xl font-bold transition-all duration-300 after:absolute after:left-1/2 after:bottom-0 after:h-[2px] after:w-0 after:-translate-x-1/2 after:bg-pink-400 hover:after:w-full after:transition-all after:duration-300 after:content-[""]'

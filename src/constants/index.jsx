@@ -9,6 +9,7 @@ const navLinks = [
   { id: "skills", title: "Skills" },
   { id: "client", title: "Client Work" },
   { id: "projects", title: "Projects" },
+  // { id: "opensource", title: "Open Source" },
   { id: "achievements", title: "Achievements" },
   { id: "experiences", title: "Experiences" },
   { id: "contact", title: "Contact" },
@@ -325,10 +326,19 @@ const experiences = {
     {
       title: "Project Admin : NeoNest",
       company: "GirlScript Summer of Code",
-      duration: "July 2025 – Present",
+      duration: "July 2025 – October 2025",
       description:
-        "Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development.",
+       <p>Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development. Ended the season with <span className="font-bold text-green-400"> 92 </span> forks, <span className="font-bold text-green-400"> 40 </span> stars, <span className="font-bold text-green-400"> 42 </span> merged PRs and <span className="font-bold text-green-400"> 35 </span> new contributors. </p>,
       image: "gssoc.jpg",
+    },
+    {
+      title: "Project Admin : NeoNest",
+      company: "Commit and Conquer by CodeBenders, IGDTUW",
+      duration: "October 2025 – November 2025",
+      description:
+       <p>Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development. </p>,
+      //  Ended the season with <span className="font-bold text-green-400"> 92 </span> forks, <span className="font-bold text-green-400"> 40 </span> stars, <span className="font-bold text-green-400"> 42 </span> merged PRs and <span className="font-bold text-green-400"> 35 </span> new contributors.
+      image: "c&c.png",
     },
     {
       title: "Open Source Contributor",
@@ -393,6 +403,100 @@ const latest = {
   link: "https://github.com/AditiGupta-tech/neonest",
   linkText: "Contribute Now",
 };
+
+// export const openSourceProjects = [
+//   {
+//     id: 1,
+//     title: "Commit & Conquer",
+//     org: "CodeBenders, IGDTUW",
+//     role: "Open Source Contributor",
+//     description:
+//       "An open-source contribution program focused on mentorship, collaboration, and impactful community-driven projects.",
+//     highlights: [
+//       { label: "Stars", value: "150+" },
+//       { label: "Pull Requests", value: "25+" },
+//       { label: "Contributors", value: "200+" },
+//     ],
+//     images: [
+//       "/images/commit1.png",
+//       "/images/commit2.png",
+//       "/images/commit3.png",
+//     ],
+//   },
+//   {
+//     id: 2,
+//     title: "GirlScript Summer of Code '25",
+//     org: "GirlScript Foundation",
+//     role: "Contributor & Project Maintainer",
+//     description:
+//       "Contributed to multiple open-source repositories, improving UI/UX and optimizing performance across projects.",
+//     highlights: [
+//       { label: "Stars", value: "300+" },
+//       { label: "PRs Merged", value: "40+" },
+//       { label: "Participants", value: "1000+" },
+//     ],
+//     images: [
+//       "/images/gssoc1.png",
+//       "/images/gssoc2.png",
+//       "/images/gssoc3.png",
+//     ],
+//   },
+// ];
+
+// export const openSourceProjects = [
+//   {
+//     name: "GirlScript Summer of Code 2025",
+//     shortName: "GSSoC'25",
+//     program: "GirlScript Foundation",
+//     role: "Contributor",
+//     description:
+//       "Contributed to multiple repositories, raising PRs, improving documentation, and fixing bugs in major open-source projects.",
+//     repo: "https://github.com/GSSOC",
+//     link: "https://gssoc.girlscript.tech/",
+//     image: "/images/gssoc.png",
+//     theme: "gssoc",
+//     stats: { PRs: 18, Merged: 15 },
+//   },
+//   {
+//     name: "Commit & Conquer",
+//     shortName: "Commit&Conquer",
+//     program: "Hackathon",
+//     role: "Open Source Contributor",
+//     description:
+//       "Worked on full-stack enhancements, API integration, and improved backend logic for a project during the event.",
+//     repo: "https://github.com/commit-and-conquer",
+//     link: "https://commitandconquer.tech",
+//     image: "/images/commit.png",
+//     theme: "commit",
+//     stats: { PRs: 8, Merged: 6 },
+//   },
+//   {
+//     name: "CodeBenders",
+//     shortName: "CodeBenders",
+//     program: "IGDTUW Event",
+//     role: "Team Lead & Developer",
+//     description:
+//       "Led development on a collaborative platform encouraging open contributions and real-time code learning.",
+//     repo: "https://github.com/codebenders",
+//     link: "https://codebenders.tech",
+//     image: "/images/codebenders.png",
+//     theme: "codebenders",
+//     stats: { PRs: 5, Merged: 4 },
+//   },
+//   {
+//     name: "IGDTUW Open Source",
+//     shortName: "IGDTUW",
+//     program: "University Program",
+//     role: "Contributor",
+//     description:
+//       "Participated in community-driven projects, improving features and documentation for academic repositories.",
+//     repo: "https://github.com/igdtuw",
+//     link: "https://igdtuw.ac.in/",
+//     image: "/images/igdtuw.png",
+//     theme: "igdtuw",
+//     stats: { PRs: 6, Merged: 5 },
+//   },
+// ];
 
 export {
   navLinks,

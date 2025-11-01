@@ -172,7 +172,7 @@ const Experiences = () => {
   }, []);
 
   return (
-    <section className="mt-16 px-6 sm:px-10 overflow-hidden">
+    <section className="px-6 sm:px-10 overflow-hidden">
       <div className="text-center mb-14">
         <p className={`${styles.sectionSubText} text-[#c4b5fd] animate-pulse`}>
           Work, Internships & Community

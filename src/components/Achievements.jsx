@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { achievements } from "../constants";
+import Certificates from "./Certificates";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -241,6 +242,7 @@ const Achievements = () => {
   {achievements.map((achievement, index) => (
     <AchievementBlock key={`achievement-${index}`} {...achievement} />
   ))}
+   <Certificates/>
 </div>
     </>
   );

@@ -398,6 +398,51 @@ const experiences = {
   ],
 };
 
+// src/constants/constants.js
+
+export const certificates = [
+  {
+    name: "Google Cloud Study Jams",
+    image: "/certificates/gcloud-foundations.png",
+    textColor: "text-[#00e6ff]", // bright cyan
+  },
+  {
+    name: "Weignite",
+    image: "/Weignite.png",
+    textColor: "text-[#ff4fa3]", // neon pink
+  },
+  {
+    name: "LeanIn Hacks",
+    image: "/LeanIn.png",
+    textColor: "text-[#a64eff]", // violet purple
+  },
+  {
+    name: "DSA Cohort by CodeBenders",
+    image: "/DSA.jpg",
+    textColor: "text-[#3cff90]", // mint green
+  },
+  {
+    name: "IoT Quiz",
+    image: "/IoT.jpg",
+    textColor: "text-[#ffb84d]", // golden orange
+  },
+  {
+    name: "MAD Workshop",
+    image: "/MAD.png",
+    textColor: "text-[#ff6347]", // coral red
+  },
+  {
+    name: "AssetMerkle 2024",
+    image: "/AM'24.jpg",
+    textColor: "text-[#4df3ff]", // light aqua
+  },
+  {
+    name: "Aperture 2.0",
+    image: "/Aperture 2.0.png",
+    textColor: "text-[#ff6bcb]", // bright pinkish-magenta
+  },
+];
+
 const latest = {
   title: "🚀 Project Admin: NeoNest, GSSoC'25",
   link: "https://github.com/AditiGupta-tech/neonest",

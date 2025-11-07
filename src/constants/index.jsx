@@ -398,48 +398,56 @@ const experiences = {
   ],
 };
 
-// src/constants/constants.js
-
 export const certificates = [
   {
     name: "Google Cloud Study Jams",
-    image: "/certificates/gcloud-foundations.png",
-    textColor: "text-[#00e6ff]", // bright cyan
+    image: "/gcsj.png",
+    textColor: "text-[#00e6ff]", 
+  },
+  {
+    name: "GSSOC'25",
+    image: "/gssoc_certi.jpg",
+    textColor: "text-[#FFB347]",
+  },
+  {
+    name: "SSOC 4.0",
+    image: "/ssoc_certi.jpg",
+    textColor: "text-[#C7A6FF]", 
   },
   {
     name: "Weignite",
     image: "/Weignite.png",
-    textColor: "text-[#ff4fa3]", // neon pink
+    textColor: "text-[#ff4fa3]", 
   },
   {
     name: "LeanIn Hacks",
     image: "/LeanIn.png",
-    textColor: "text-[#a64eff]", // violet purple
+    textColor: "text-[#a64eff]",
   },
   {
     name: "DSA Cohort by CodeBenders",
     image: "/DSA.jpg",
-    textColor: "text-[#3cff90]", // mint green
+    textColor: "text-[#3cff90]", 
   },
   {
     name: "IoT Quiz",
     image: "/IoT.jpg",
-    textColor: "text-[#ffb84d]", // golden orange
+    textColor: "text-[#ffb84d]",
   },
   {
     name: "MAD Workshop",
     image: "/MAD.png",
-    textColor: "text-[#ff6347]", // coral red
+    textColor: "text-[#ff6347]", 
   },
   {
     name: "AssetMerkle 2024",
     image: "/AM'24.jpg",
-    textColor: "text-[#4df3ff]", // light aqua
+    textColor: "text-[#4df3ff]",
   },
   {
     name: "Aperture 2.0",
     image: "/Aperture 2.0.png",
-    textColor: "text-[#ff6bcb]", // bright pinkish-magenta
+    textColor: "text-[#ff6bcb]", 
   },
 ];
 

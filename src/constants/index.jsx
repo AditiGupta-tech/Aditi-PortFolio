@@ -233,7 +233,7 @@ const achievements = [
       { name: "Figma", color: "text-yellow-400 border-yellow-400" },
       { name: "HospitalManagement", color: "text-yellow-400 border-yellow-400" },
     ],
-    image: "/images/hackverse.png",
+    image: "/Medi/1.png",
   },
   {
     name: "Semi Finalist - Build With India'25, Google",
@@ -255,7 +255,7 @@ const achievements = [
       { name: "UI/UX", color: "text-cyan-400 border-cyan-400" },
       { name: "Figma", color: "text-cyan-400 border-cyan-400" },
     ],
-    image: "/images/codeclash.png",
+    image: "/js.png",
   },
   {
     name: "Semi Finalist - Smart Delhi Ideathon'25, GGSIPU | Vigyan Bhawan",
@@ -413,6 +413,11 @@ export const certificates = [
     name: "SSOC 4.0",
     image: "/ssoc_certi.jpg",
     textColor: "text-[#C7A6FF]", 
+  },
+  {
+    name: "HackVision - IEEE NSUT",
+    image: "/hv.jpg",
+    textColor: "text-[#10B981]", 
   },
   {
     name: "Weignite",

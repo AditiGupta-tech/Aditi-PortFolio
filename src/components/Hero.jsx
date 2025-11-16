@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { styles } from "../styles";
 import { ChevronDown } from "lucide-react";
-import Latest from "./Latest";
+// import Latest from "./Latest";
 
 const typingText = "Building with Logic ⚙️, Styling with Spark ⚡";
 const matrixChars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*";
@@ -111,7 +111,7 @@ const Hero = () => {
     transition={{ duration: 1.2, delay: 0.4 }}
     className="w-full"
   >
-    <Latest />
+    {/* <Latest /> */}
   </motion.div>
 
   <a href="#about" className="block"> 

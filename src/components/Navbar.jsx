@@ -198,11 +198,11 @@ const Navbar = () => {
         </a>
 
         {/* Desktop Nav */}
-        <ul className="list-none hidden lg:flex flex-row gap-6 lg:gap-2">
+        <ul className="list-none hidden lg:flex flex-row gap-6 lg:gap-1">
           {navLinks.map((nav) => (
             <li
               key={nav.id}
-              className={`px-3 py-1 rounded-full transition-all duration-300 cursor-pointer
+              className={`px-3 rounded-full transition-all duration-300 cursor-pointer
                 ${active === nav.title ? "glow-text text-white shadow-md scale-105" : "text-secondary hover:glow-text hover:scale-105"}
               `}
               onClick={() => setActive(nav.title)}

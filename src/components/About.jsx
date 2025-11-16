@@ -133,44 +133,46 @@ const About = () => {
         <div className="max-w-2xl">
           <p
             ref={paragraphRef}
-            className="text-secondary text-[17px] leading-[30px] tracking-wide"
+            className="text-secondary text-[15px] leading-[30px] tracking-wide"
           >
-            👩‍💻 I’m a Computer Science undergrad driven by curiosity and creative chaos. Whether it's building sleek UIs, architecting scalable apps, or battling bugs at 2 AM, I love bringing ideas to life.
-            <br /><br />
-            ⚡ Hackathons, open-source, and real-world problem-solving excite me. Always up to collaborate, innovate, and ship bold things!
+            I’m a Computer Science undergrad who loves crafting sleek UIs and architecting full-stack systems. I enjoy turning wild ideas into working products.
+            I’ve participated in numerous hackathons and proudly made it as a <strong className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent font-semibold">
+              5× Hackathon Finalist </strong> . Every event taught me to think fast, build smarter and collaborate better.
+            I’m passionate about open-source, AI and real-world problem solving and shipping things that actually make a difference. <br /> Always up to brainstorm, build and break boundaries with like-minded creators!
           </p>
 
+
           {/* Social Buttons */}
-<div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-4">
-  <a
-    ref={button1Ref}
-    href="https://www.linkedin.com/in/aditi-gupta-464024324/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="neon-btn"
-  >
-    <Linkedin className="mr-2" size={18} />
-    LinkedIn
-  </a>
-  <a
-    ref={button2Ref}
-    href="https://github.com/AditiGupta-tech"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="neon-btn"
-  >
-    <Github className="mr-2" size={18} />
-    GitHub
-  </a>
-  <a
-    ref={button3Ref}
-    href="mailto:aditig135@gmail.com"
-    className="neon-btn"
-  >
-    <Mail className="mr-2" size={18} />
-    Email
-  </a>
-</div>
+          <div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-4">
+            <a
+              ref={button1Ref}
+              href="https://www.linkedin.com/in/aditi-gupta-464024324/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="neon-btn"
+            >
+              <Linkedin className="mr-2" size={18} />
+              LinkedIn
+            </a>
+            <a
+              ref={button2Ref}
+              href="https://github.com/AditiGupta-tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="neon-btn"
+            >
+              <Github className="mr-2" size={18} />
+              GitHub
+            </a>
+            <a
+              ref={button3Ref}
+              href="mailto:aditig135@gmail.com"
+              className="neon-btn"
+            >
+              <Mail className="mr-2" size={18} />
+              Email
+            </a>
+          </div>
 
         </div>
       </div>

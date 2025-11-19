@@ -191,6 +191,43 @@ const projects = [
 ];
 
 const achievements = [
+  {
+    name: "Qualified Internal Round - SIH'25",
+    description: (
+      <>
+        <span className="font-bold text-blue-400">Problem ID : 25071</span> <br />
+        <span className="font-bold text-blue-400">Al-Based Rockfall Prediction and Alert System for Open-Pit Mines</span> <br />
+        Built <span className="text-yellow-400 font-semibold underline underline-offset-2"> RockIQ
+        </span>, a <span className="text-pink-400 font-bold">full-stack website with Gen-AI and ML</span> which detects rockfall probability for pit mines and visualises risks using a <span className="text-pink-400 font-bold">DEM model</span>. <br />
+        {" "}
+      </>
+    ),
+    tags: [
+      { name: "SIH", color: "text-blue-400 border-blue-400" },
+      { name: "Internals", color: "text-cyan-400 border-cyan-400" },
+      { name: "AIML", color: "text-cyan-400 border-cyan-400" },
+      { name: "TeamCodeVixens", color: "text-cyan-400 border-cyan-400" },
+    ],
+    image: "/sih.png",
+  },
+    {
+    name: "Finalsists - HackVision, NSUT",
+    description: (
+      <>
+        <span className="font-bold text-blue-400">NEXT-GEN HEALTH TECH</span> <br />
+        Built <span className="text-yellow-400 font-semibold underline underline-offset-2"> Remotion
+        </span>{" "} which focuses on helping individuals with paralysis or injuries affecting physical movement using machine learning by tracking motion progress and providing visualisations and valuable insights.
+        {" "}
+      </>
+    ),
+    tags: [
+      { name: "HackVision", color: "text-pink-400 border-pink-400" },
+      { name: "ML", color: "text-yellow-400 border-yellow-400" },
+      { name: "WebDev", color: "text-yellow-400 border-yellow-400" },
+      { name: "TeamHealSync", color: "text-yellow-400 border-yellow-400" },
+    ],
+    image: "/hackvision.jpeg",
+  },
     {
     name: "Top 10 - UX Voyage, NSUT",
     description: (
@@ -207,10 +244,10 @@ const achievements = [
       </>
     ),
     tags: [
-      { name: "UXVoyage", color: "text-pink-400 border-pink-400" },
-      { name: "UI/UX", color: "text-yellow-400 border-yellow-400" },
-      { name: "Figma", color: "text-yellow-400 border-yellow-400" },
-      { name: "TeamUxxelerate", color: "text-yellow-400 border-yellow-400" },
+      { name: "UXVoyage", color: "text-blue-400 border-blue-400" },
+      { name: "UI/UX", color: "text-cyan-400 border-cyan-400" },
+      { name: "Figma", color: "text-cyan-400 border-cyan-400" },
+      { name: "TeamUxxelerate", color: "text-cyan-400 border-cyan-400" },
     ],
     image: "/uxvoyage.png",
   },
@@ -413,11 +450,6 @@ export const certificates = [
     name: "SSOC 4.0",
     image: "/ssoc_certi.jpg",
     textColor: "text-[#C7A6FF]", 
-  },
-  {
-    name: "HackVision - IEEE NSUT",
-    image: "/hv.jpg",
-    textColor: "text-[#10B981]", 
   },
   {
     name: "Weignite",

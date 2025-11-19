@@ -452,6 +452,21 @@ export const certificates = [
     textColor: "text-[#C7A6FF]", 
   },
   {
+    name: "GenAI Internship",
+    image: "/genai_internship.jpg",
+    textColor: "text-[#FF6B6B]", 
+  },
+  {
+    name: "Commit & Conquer",
+    image: "/c&c_certi.jpg",
+    textColor: "text-[#1E3A8A]",
+  },
+  {
+    name: "AlgoVerse",
+    image: "/Algoverse.jpg",
+    textColor: "text-[#A8E6CF]", 
+  },
+  {
     name: "Weignite",
     image: "/Weignite.png",
     textColor: "text-[#ff4fa3]", 
@@ -462,7 +477,7 @@ export const certificates = [
     textColor: "text-[#a64eff]",
   },
   {
-    name: "DSA Cohort by CodeBenders",
+    name: "DSA Cohort",
     image: "/DSA.jpg",
     textColor: "text-[#3cff90]", 
   },

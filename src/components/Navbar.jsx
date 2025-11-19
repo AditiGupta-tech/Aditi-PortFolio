@@ -187,7 +187,7 @@ const Navbar = () => {
     >
       <div className="w-full flex justify-between items-center max-w-7xl mx-auto flex-wrap px-2 sm:px-6">
         <a
-          href="/AditiGupta_ResumeLatest.pdf"
+          href="/AditiGupta_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="relative text-pink-400 text-xl font-bold transition-all duration-300

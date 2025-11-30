@@ -167,6 +167,16 @@ const projects = [
       "/Neo/16.png", "/Neo/17.png", "/Neo/18.png", "/Neo/19.png", "/Neo/20.png", "/Neo/21.png",],
   },
   {
+    title: "pyfilemetre: CLI Application",
+    description:
+      "pyfilemetre is a Python CLI tool that counts classes and functions, checks for docstrings, and generates Markdown reports for Python projects. It is designed to give you a clear, file-by-file summary of your codebase quickly.",
+    tech: ["Python 3", "argparse", "AST"],
+    code: "#",
+    demo: "#",
+    live: "https://pypi.org/project/pyfilemetre/0.1.7/",
+    screenshots: ["/pfm/pfm1.png", "/pfm/pfm2.png", "/pfm/pfm3.png"],
+  },
+  {
     title: "AI News Bias Detector (Internship Project)",
     description:
       "An AI-powered tool that fetches real-time news via NewsAPI, detects political bias using BERT and keyword matching, and evaluates sentiment/objectivity with TextBlob. Helps users understand media bias and form informed opinions.",
@@ -436,11 +446,11 @@ const experiences = {
 };
 
 export const certificates = [
-  {
-    name: "Google Cloud Study Jams",
-    image: "/gcsj.png",
-    textColor: "text-[#00e6ff]", 
-  },
+  // {
+  //   name: "Google Cloud Study Jams",
+  //   image: "/gcsj.png",
+  //   textColor: "text-[#00e6ff]", 
+  // },
   {
     name: "GSSOC'25",
     image: "/gssoc_certi.jpg",

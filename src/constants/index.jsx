@@ -446,11 +446,11 @@ const experiences = {
 };
 
 export const certificates = [
-  // {
-  //   name: "Google Cloud Study Jams",
-  //   image: "/gcsj.png",
-  //   textColor: "text-[#00e6ff]", 
-  // },
+  {
+    name: "Google Cloud Study Jams",
+    image: "/gcsj.png",
+    textColor: "text-[#00e6ff]", 
+  },
   {
     name: "GSSOC'25",
     image: "/gssoc_certi.jpg",

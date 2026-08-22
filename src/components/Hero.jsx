@@ -92,7 +92,7 @@ const Hero = () => {
                 🎓 Batch: 2028
               </span>
               <span className="text-xs md:text-sm text-white px-4 py-1 rounded-full bg-green-600/10 border border-green-400 glow-border backdrop-blur-sm">
-                📈 CGPA: 9.24
+                📈 CGPA: 9.22
               </span>
             </div>
 

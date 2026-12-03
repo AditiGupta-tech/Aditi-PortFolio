@@ -31,7 +31,6 @@ const Card = ({ project }) => {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
     >
-      {/* LEFT SIDE */}
       <div className="md:w-1/2 flex flex-col gap-4 justify-between z-10">
         <div>
           <h2 className="text-[28px] font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ff00c8] to-[#7f00ff]">
@@ -46,7 +45,7 @@ const Card = ({ project }) => {
           {project.tech?.map((tech, i) => (
             <span
               key={i}
-              className="px-3 py-1 text-sm font-medium rounded-full border border-[#ff2cb1] text-[#ff2cb1] bg-[#ff2cb11a] hover:shadow-[0_0_10px_#ff2cb1] transition-all duration-300"
+              className="px-3 py-1 text-sm font-medium rounded-full border border-[#ff2cb1] text-[#ff2cb1] bg-[#ff2cb11a] hover:shadow-[0_0_10px_#ff2cb1]"
             >
               {tech}
             </span>
@@ -55,7 +54,7 @@ const Card = ({ project }) => {
 
         <div className="flex gap-4 mt-5">
           <div className="flex rounded-lg overflow-hidden border border-white/10 shadow-md divide-x divide-white/10 bg-[#111]">
-            {/* GitHub */}
+
             <a
               href={project.code}
               target="_blank"
@@ -67,7 +66,6 @@ const Card = ({ project }) => {
               <Github className="w-5 h-5" />
             </a>
 
-            {/* Live Demo */}
             <a
               href={project.demo}
               target="_blank"
@@ -79,7 +77,6 @@ const Card = ({ project }) => {
               <Play className="w-5 h-5" />
             </a>
 
-            {/* Visit Site */}
             <a
               href={project.live}
               target="_blank"
@@ -94,7 +91,6 @@ const Card = ({ project }) => {
         </div>
       </div>
 
-      {/* RIGHT SIDE */}
       <div className="md:w-1/2 mt-6 md:mt-0 flex flex-col items-center relative z-10">
         <h3 className="text-white mb-2 self-start font-semibold">
           Glimpses of the Website
@@ -102,7 +98,6 @@ const Card = ({ project }) => {
 
         <div className="absolute inset-0 blur-3xl opacity-20 bg-gradient-to-br from-[#ff00c8] via-transparent to-[#7f00ff] rounded-3xl pointer-events-none" />
 
-        {/* Carousel */}
         <div className="relative w-full h-[350px] rounded-xl overflow-hidden border border-white/10 z-10 shadow-[0_0_25px_#ff00c87a] bg-[#ffffff06] backdrop-blur-md">
           <AnimatePresence mode="wait">
             <motion.img
@@ -117,7 +112,6 @@ const Card = ({ project }) => {
             />
           </AnimatePresence>
 
-          {/* Navigation */}
           <button
             onClick={prevImg}
             className="absolute left-2 top-1/2 -translate-y-1/2  p-2 rounded-full hover:bg-[#ff00c860] transition z-20"
@@ -132,17 +126,15 @@ const Card = ({ project }) => {
           </button>
         </div>
 
-        {/* Dots */}
         <div className="flex gap-2 mt-3 z-10 dots-hidden">
           {screenshots.map((_, index) => (
             <div
               key={index}
               onClick={() => setCurrentImg(index)}
-              className={`w-1 h-1 rounded-full cursor-pointer transition-all ${
-                index === currentImg
+              className={`w-1 h-1 rounded-full cursor-pointer ${index === currentImg
                   ? "bg-gradient-to-r from-[#ff00c8] to-[#7f00ff] shadow-[0_0_8px_#ff00c8]"
                   : "bg-white/20"
-              }`}
+                }`}
             />
           ))}
         </div>

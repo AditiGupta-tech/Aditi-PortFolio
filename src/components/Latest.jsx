@@ -70,7 +70,7 @@ const Latest = () => {
           href={latest.link}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center mt-2 text-cyan-400 font-semibold hover:bg-cyan-500 hover:text-black transition-all text-base px-3 py-1.5 rounded-md shadow-[0_0_10px_#00ffff55]"
+          className="inline-flex items-center mt-2 text-cyan-400 font-semibold hover:bg-cyan-500 hover:text-black text-base px-3 py-1.5 rounded-md shadow-[0_0_10px_#00ffff55]"
         >
           {latest.linkText}&nbsp;
           <ExternalLink size={16} />

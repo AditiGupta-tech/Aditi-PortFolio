@@ -11,52 +11,79 @@ const Certificates = () => {
   const imagePopupRef = useRef(null);
   const headingRef = useRef(null);
 
+
   useEffect(() => {
-    gsap.fromTo(
-      headingRef.current,
-      { opacity: 0, y: -20 },
-      {
-        opacity: 1,
-        y: 0,
-        duration: 0.8,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: headingRef.current,
-          start: "top 90%",
-          toggleActions: "play none none reverse",
-        },
-      }
-    );
+    const heading = headingRef.current;
+    if (!heading) return;
+
+    const ctx = gsap.context(() => {
+      gsap.fromTo(
+        heading,
+        { opacity: 0, y: -20 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.8,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: heading,
+            start: "top 90%",
+            toggleActions: "play none none reverse",
+          },
+        }
+      );
+    });
+
+    return () => ctx.revert();
   }, []);
 
   useEffect(() => {
-    if (activeCert && imagePopupRef.current) {
+    const popup = imagePopupRef.current;
+    if (!activeCert || !popup) return;
+
+    const ctx = gsap.context(() => {
       gsap.fromTo(
-        imagePopupRef.current,
-        { opacity: 0, scale: 0.7, rotate: -5 },
+        popup,
+        { opacity: 0, scale: 0.85, rotation: -3 },
         {
           opacity: 1,
           scale: 1,
-          rotate: 0,
-          duration: 0.5,
-          ease: "elastic.out(1, 0.5)",
+          rotation: 0,
+          duration: 0.35,
+          ease: "power2.out",
+          overwrite: "auto",
         }
       );
-    }
+    }, popup);
+
+    return () => ctx.revert();
   }, [activeCert]);
+
 
   const handleCertClick = (cert) => setActiveCert(cert);
 
+
   const handleClosePopup = () => {
-    gsap.to(imagePopupRef.current, {
+    const popup = imagePopupRef.current;
+
+    if (!popup) {
+      setActiveCert(null);
+      return;
+    }
+
+    gsap.killTweensOf(popup);
+
+    gsap.to(popup, {
       opacity: 0,
-      scale: 0.7,
-      rotate: 5,
-      duration: 0.3,
-      ease: "power3.in",
+      scale: 0.85,
+      rotation: 3,
+      duration: 0.2,
+      ease: "power2.in",
+      overwrite: true,
       onComplete: () => setActiveCert(null),
     });
   };
+
 
   useEffect(() => {
     const handleKeyDown = (event) => {
@@ -69,8 +96,7 @@ const Certificates = () => {
   }, [activeCert]);
 
   return (
-    <section className="relative w-full py-8 sm:py-10 md:py-14 px-4 sm:px-8 lg:px-12 xl:px-20">
-      {/* Heading */}
+    <section className="relative w-full py-3 sm:py-3 md:py-5 px-4 sm:px-8 lg:px-12 xl:px-20">
       <div className="text-center mb-6 sm:mb-8 md:mb-10">
         <p
           ref={headingRef}
@@ -85,7 +111,6 @@ const Certificates = () => {
         </p>
       </div>
 
-      {/* Buttons Grid */}
       <div
         className="
     flex flex-wrap justify-start gap-6 sm:gap-8 lg:gap-10 
@@ -97,13 +122,13 @@ const Certificates = () => {
             <button
               onClick={() => handleCertClick(cert)}
               className={`
-      relative w-full px-10 py-2 rounded-3xl
+      relative w-full px-3 py-1 rounded-3xl
       bg-gray-900/70
-      ${cert.textColor} font-semibold text-base md:text-lg
+      ${cert.textColor} font-semibold text-base md:text-md
       border-2 border-white shadow-[0_4px_8px_rgba(31,41,55,0.6),_0_-4px_8px_rgba(31,41,55,0.6),_4px_0_8px_rgba(31,41,55,0.6),_-4px_0_8px_rgba(31,41,55,0.6)]
       hover:shadow-[0_6px_12px_rgba(31,41,55,0.8),_0_-6px_12px_rgba(31,41,55,0.8),_6px_0_12px_rgba(31,41,55,0.8),_-6px_0_12px_rgba(31,41,55,0.8),_inset_0_1px_2px_rgba(255,255,255,0.2)]
       hover:brightness-110
-      transition-all duration-300 ease-out backdrop-blur-md
+      ease-out backdrop-blur-md
       active:scale-[0.96] overflow-hidden whitespace-nowrap
     `}
             >
@@ -121,7 +146,6 @@ const Certificates = () => {
         ))}
       </div>
 
-      {/* Popup */}
       {activeCert && (
         <div
           className="
@@ -140,18 +164,16 @@ const Certificates = () => {
           border border-[#ff4fa3]/50
           shadow-[0_0_25px_#ff4fa3/40]
           w-full max-w-[90vw] sm:max-w-md md:max-w-lg lg:max-w-xl
-          transform scale-0 opacity-0
         "
               onClick={(e) => e.stopPropagation()}
             >
-              {/* Close button */}
               <button
                 onClick={handleClosePopup}
                 className="
             absolute -top-3 -right-3 sm:-top-4 sm:-right-4
             bg-[#ff4fa3] text-white rounded-full
             w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center text-lg font-bold
-            hover:bg-[#ff4fa3]/80 transition-all duration-200
+            hover:bg-[#ff4fa3]/80
             shadow-[0_0_8px_#ff4fa3] z-10
           "
                 aria-label="Close"

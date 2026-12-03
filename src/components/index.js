@@ -10,7 +10,8 @@ import Contact from "./Contact";
 import CanvasLoader from "./Loader";
 import Footer from "./Footer";
 import NeonInteractiveBG from "./NeonBG";
-import Client from './Client';
+// import Client from './Client';
+// import UBSInternship from './UBSInternship';
 // import OpenSource from './OpenSource';
 
 export {
@@ -18,8 +19,9 @@ export {
   Hero,
   Navbar,
   About,
+  // UBSInternship,
   Skills,
-  Client,
+  // Client,
   Projects,
   Achievements,
   // OpenSource,

@@ -7,12 +7,12 @@ import {
 const navLinks = [
   { id: "about", title: "About" },
   { id: "skills", title: "Skills" },
-  { id: "client", title: "Client Work" },
+  // { id: "client", title: "Work" },
   { id: "projects", title: "Projects" },
   // { id: "opensource", title: "Open Source" },
-  { id: "achievements", title: "Achievements" },
   { id: "experiences", title: "Experiences" },
-  { id: "contact", title: "Contact" },
+  { id: "achievements", title: "Achievements" },
+  // { id: "contact", title: "Contact" },
 ];
 
 const services = [
@@ -67,7 +67,10 @@ const techCategories = [
     items: [
       { name: "Node.js", icon: "FaNodeJs", proficiency: 90 },
       { name: "Express.js", icon: "SiExpress", proficiency: 80 },
-      { name: "ThunderClient", icon: "BsThunderbolt", proficiency: 95 },
+      { name: "REST APIs", icon: "FaServer", proficiency: 90 },
+      { name: "JWT", icon: "SiJsonwebtokens", proficiency: 95 },
+      { name: "bcrypt.js", icon: "SiBcrypt", proficiency: 95 },
+      { name: "Thunder Client", icon: "BsThunderbolt", proficiency: 80 },
     ],
   },
   {
@@ -78,6 +81,16 @@ const techCategories = [
     items: [
       { name: "MySQL", icon: "DiMysql", proficiency: 75 },
       { name: "MongoDB", icon: "DiMongodb", proficiency: 90 },
+    ],
+  },
+  {
+    title: "DevOps",
+    icon: "Workflow",
+    color: "#e34c26",
+    type: "tech",
+    items: [
+      { name: "Git", icon: "FaGitAlt", proficiency: 80 },
+      { name: "GitHub", icon: "FaGithub", proficiency: 90 },
     ],
   },
   {
@@ -92,16 +105,6 @@ const techCategories = [
     ],
   },
   {
-    title: "DevOps",
-    icon: "Workflow",
-    color: "#e34c26",
-    type: "tech",
-    items: [
-      { name: "Git", icon: "FaGitAlt", proficiency: 80 },
-      { name: "GitHub", icon: "FaGithub", proficiency: 90 },
-    ],
-  },
-  {
     title: "Soft Skills",
     icon: "Usercheck",
     color: "#F472B6",
@@ -111,8 +114,8 @@ const techCategories = [
       { name: "Leadership", icon: "Users", description: "Growing by leading, guiding and owning team outcomes", proficiency: 95 },
       { name: "Adaptability", icon: "RefreshCw", description: "Thrived the industry through change", proficiency: 90 },
       { name: "Quick Learner", icon: "Bolt", description: "Learning and adapting to tech at pace", proficiency: 85 },
-      { name: "Networking", icon: "Share2", description: "Collaborating with like-minded people", proficiency: 90 },
       { name: "Time Management", icon: "Clock", description: "Balancing chaos with calm execution", proficiency: 88 },
+      { name: "Networking", icon: "Share2", description: "Collaborating with like-minded people", proficiency: 90 },
     ],
   },
 ];
@@ -167,7 +170,7 @@ const projects = [
       "/Neo/16.png", "/Neo/17.png", "/Neo/18.png", "/Neo/19.png", "/Neo/20.png", "/Neo/21.png",],
   },
   {
-    title: "pyfilemetre: CLI Application",
+    title: "pyfilemetre",
     description:
       "pyfilemetre is a Python CLI tool that counts classes and functions, checks for docstrings, and generates Markdown reports for Python projects. It is designed to give you a clear, file-by-file summary of your codebase quickly.",
     tech: ["Python 3", "argparse", "AST"],
@@ -177,7 +180,7 @@ const projects = [
     screenshots: ["/pfm/pfm1.png", "/pfm/pfm2.png", "/pfm/pfm3.png"],
   },
   {
-    title: "AI News Bias Detector (Internship Project)",
+    title: "AI News Bias Detector",
     description:
       "An AI-powered tool that fetches real-time news via NewsAPI, detects political bias using BERT and keyword matching, and evaluates sentiment/objectivity with TextBlob. Helps users understand media bias and form informed opinions.",
     tech: ["Python", "BERT transformer", "Streamlit", "TextBlob", "PyTorch", "News API", "Hugging Face Transformers"],
@@ -202,6 +205,29 @@ const projects = [
 
 const achievements = [
   {
+    name: "National Semi-Finalist - Flipkart GRiD 8.0'26",
+    description: (
+      <>
+        <br />
+        Advanced to the{" "}
+        <span className="text-pink-400 font-bold">
+          National Semi-Finals
+        </span>
+        , competing among{" "}
+        <span className="text-green-400 font-bold">
+          165K+ registered participants
+        </span>
+      </>
+    ),
+    tags: [
+      { name: "Flipkart", color: "text-pink-400 border-pink-400" },
+      { name: "GRiD 8.0", color: "text-yellow-400 border-yellow-400" },
+      { name: "National Level", color: "text-yellow-400 border-yellow-400" },
+      { name: "Semi-Finalist", color: "text-yellow-400 border-yellow-400" },
+    ],
+    image: "/fg.png",
+  },
+  {
     name: "Qualified Internal Round - SIH'25",
     description: (
       <>
@@ -220,7 +246,7 @@ const achievements = [
     ],
     image: "/sih.png",
   },
-    {
+  {
     name: "Finalsists - HackVision, NSUT",
     description: (
       <>
@@ -238,16 +264,16 @@ const achievements = [
     ],
     image: "/hackvision.jpeg",
   },
-    {
+  {
     name: "Top 10 - UX Voyage, NSUT",
     description: (
       <>
         <span className="font-bold text-blue-400">Problem Statement 1</span> <br />
         <span className="font-bold text-blue-400">The Forgotten Tech: Designing for the digitally left behind.</span> <br />
-        Built an app prototype for 
+        Built an app prototype for
         {" "}
         <span className="text-yellow-400 font-semibold underline underline-offset-2"> Sugam Sahayak
-        </span>{" "} 
+        </span>{" "}
         using <span className="text-pink-400 font-bold">Figma</span>. <br />
         Our team qualified as{" "}
         <span className="text-green-400 font-bold">Top 10</span> teams in the finale.
@@ -371,26 +397,50 @@ const achievements = [
 const experiences = {
   professional: [
     {
-      title: "Project Admin : NeoNest",
-      company: "GirlScript Summer of Code",
-      duration: "July 2025 – October 2025",
+      title: "McKinsey.org Forward Program Learner",
+      company: "McKinsey.org",
+      duration: "Oct 2026 – Present",
       description:
-       <p>Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development. Ended the season with <span className="font-bold text-green-400"> 92 </span> forks, <span className="font-bold text-green-400"> 40 </span> stars, <span className="font-bold text-green-400"> 42 </span> merged PRs and <span className="font-bold text-green-400"> 35 </span> new contributors. </p>,
-      image: "gssoc.jpg",
+        <p>Part of in the McKinsey.org Forward program to strengthen problem-solving, critical thinking, communication, and leadership skills through practical, real-world learning. </p>,
+      image: "mck.png",
     },
     {
       title: "Project Admin : NeoNest",
-      company: "Commit and Conquer by CodeBenders, IGDTUW",
-      duration: "October 2025 – November 2025",
+      company: "GirlScript Summer of Code",
+      duration: "Jul 2025 – Oct 2025",
       description:
-       <p>Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development. </p>,
-      //  Ended the season with <span className="font-bold text-green-400"> 92 </span> forks, <span className="font-bold text-green-400"> 40 </span> stars, <span className="font-bold text-green-400"> 42 </span> merged PRs and <span className="font-bold text-green-400"> 35 </span> new contributors.
-      image: "c&c.png",
+
+        <>
+          <p>
+            Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors,
+            managed issues, reviewed and merged PRs to drive impactful open-source
+            development. Ended the season with{" "}
+            <span className="font-bold text-green-400">92</span> forks,{" "}
+            <span className="font-bold text-green-400">40</span> stars,{" "}
+            <span className="font-bold text-green-400">42</span> merged PRs and{" "}
+            <span className="font-bold text-green-400">35</span> new contributors.
+            <a
+              href="https://lnkd.in/p/gKHat_7x"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-4 px-1 py-1.5 text-sm font-semibold text-purple-400 transition-all duration-200 hover:border-purple-400/60 hover:underline"
+            > View Contributor Experience ↗ </a> </p>
+        </>,
+      image: "gssoc.jpg",
     },
+    // {
+    //   title: "Project Admin : NeoNest",
+    //   company: "Commit and Conquer by CodeBenders, IGDTUW",
+    //   duration: "Oct 2025 – Nov 2025",
+    //   description:
+    //    <p>Led NeoNest as a Project Admin in GSSoC'25, collaborated with contributors, managed issues, reviewed and merged PRs to drive impactful open-source development. </p>,
+    //   //  Ended the season with <span className="font-bold text-green-400"> 92 </span> forks, <span className="font-bold text-green-400"> 40 </span> stars, <span className="font-bold text-green-400"> 42 </span> merged PRs and <span className="font-bold text-green-400"> 35 </span> new contributors.
+    //   image: "c&c.png",
+    // },
     {
       title: "Open Source Contributor",
       company: "Social Summer of Code",
-      duration: "June 2025 – August 2025",
+      duration: "Jun 2025 – Aug 2025",
       description:
         "Contributed frontend components, explored various projects and networked with mentors and admins.",
       image: "ssoc.jpg",
@@ -398,17 +448,55 @@ const experiences = {
     {
       title: "GenAI and Prompt Engineering Training Program",
       company: "IGDTUW",
-      duration: "June 2025 – July 2025 (6 weeks)",
+      duration: "Jun 2025 – Jul 2025 (6 weeks)",
       description:
         "Built an AI News Bias Detector using StreamLit, TextBlob, Hugging Face, PyTorch and NewsAPI.",
       image: "genai.jpg",
     }
   ],
+  societies: [
+    {
+      title: "Technical Associate",
+      company: "IEEE, IGDTUW",
+      duration: "Oct 2026 – Present",
+      description:
+        "Supporting technical initiatives, coordinating events, and contributing to student engagement in technology and innovation.",
+    },
+    {
+      title: "WebDev Team Member",
+      company: "Microsoft Student Chapter, IGDTUW",
+      duration: "Jul 2025 – May 2026",
+      description:
+        "Polishing the official website with engaging updates and UI enhancements.",
+    },
+    {
+      title: "Research & Content Core",
+      company: "Asssetmerkle, IGDTUW",
+      duration: "Sep 2025 – May 2026",
+      description:
+        "Contributed to research and content strategy by gathering insights, developing engaging content, and supporting research-driven initiatives for the team.",
+    },
+    // {
+    //   title: "Social Media Core",
+    //   company: "HackClub, IGDTUW",
+    //   duration: "Dec 2024 – Present",
+    //   description:
+    //     "Managing social media engagement and content flow for HackClub’s events.",
+    // }
+  ],
+
   volunteer: [
+    {
+      title: "Marketing Associate",
+      company: "IGDTUW Insider",
+      duration: "Oct 2026 – Present",
+      description:
+        "Supported marketing initiatives for the university’s annual magazine by promoting campaigns, engaging the student community, and contributing to outreach and visibility.",
+    },
     {
       title: "Head Coordinator - Event Management",
       company: "Taarangana'25, IGDTUW",
-      duration: "Feb 2025 – March 2025",
+      duration: "Feb 2025 – Mar 2025",
       description:
         "Contributed creative ideas for the fest, organized events, and led the team efficiently.",
     },
@@ -420,36 +508,23 @@ const experiences = {
         "Promoted the event with creative strategies, resulting in a 15% increase in participation.",
     },
   ],
-  societies: [
-    {
-      title: "Web Dev Club Core",
-      company: "Microsoft Student Chapter, IGDTUW",
-      duration: "July 2025 – Present",
-      description:
-        "Polishing the official website with engaging updates and UI enhancements.",
-    },
-    {
-      title: "Content Team Core",
-      company: "Assetmerkle and AM Developers Community, IGDTUW",
-      duration: "Sep 2024 – Present",
-      description:
-        "Created content for Twitter, LinkedIn, Instagram. Currently leading the AM Dev Community content team.",
-    },
-    {
-      title: "Social Media Core",
-      company: "HackClub, IGDTUW",
-      duration: "Dec 2024 – Present",
-      description:
-        "Managing social media engagement and content flow for HackClub’s events.",
-    }
-  ],
 };
 
 export const certificates = [
   {
+    name: "Adobe University Hackathon 2026",
+    image: "/auh.png",
+    textColor: "text-[#A855F7]",
+  },
+  {
     name: "Google Cloud Study Jams",
     image: "/gcsj.png",
-    textColor: "text-[#00e6ff]", 
+    textColor: "text-[#00e6ff]",
+  },
+  {
+    name: "Generative AI and Prompt Engineering Internship",
+    image: "/genai_internship.jpg",
+    textColor: "text-[#FF6B6B]",
   },
   {
     name: "GSSOC'25",
@@ -459,27 +534,22 @@ export const certificates = [
   {
     name: "SSOC 4.0",
     image: "/ssoc_certi.jpg",
-    textColor: "text-[#C7A6FF]", 
-  },
-  {
-    name: "GenAI Internship",
-    image: "/genai_internship.jpg",
-    textColor: "text-[#FF6B6B]", 
+    textColor: "text-[#C7A6FF]",
   },
   {
     name: "Commit & Conquer",
     image: "/c&c_certi.jpg",
-    textColor: "text-[#1E3A8A]",
+    textColor: "text-[#C8A2FF]",
   },
   {
     name: "AlgoVerse",
     image: "/Algoverse.jpg",
-    textColor: "text-[#A8E6CF]", 
+    textColor: "text-[#A8E6CF]",
   },
   {
     name: "Weignite",
     image: "/Weignite.png",
-    textColor: "text-[#ff4fa3]", 
+    textColor: "text-[#ff4fa3]",
   },
   {
     name: "LeanIn Hacks",
@@ -489,7 +559,7 @@ export const certificates = [
   {
     name: "DSA Cohort",
     image: "/DSA.jpg",
-    textColor: "text-[#3cff90]", 
+    textColor: "text-[#3cff90]",
   },
   {
     name: "IoT Quiz",
@@ -499,7 +569,7 @@ export const certificates = [
   {
     name: "MAD Workshop",
     image: "/MAD.png",
-    textColor: "text-[#ff6347]", 
+    textColor: "text-[#ff6347]",
   },
   {
     name: "AssetMerkle 2024",
@@ -509,7 +579,7 @@ export const certificates = [
   {
     name: "Aperture 2.0",
     image: "/Aperture 2.0.png",
-    textColor: "text-[#ff6bcb]", 
+    textColor: "text-[#ff6bcb]",
   },
 ];
 

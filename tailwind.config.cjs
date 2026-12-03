@@ -49,7 +49,11 @@ module.exports = {
         "text-glow-pulse": "text-glow-pulse 1.5s ease-in-out infinite",
         "shimmer": "shimmer 1.5s linear infinite",
         'spin-slow': 'spin 1.5s linear infinite',
-      }
+      },
+      fontFamily: {
+      sans: ['"Segoe UI"', 'Arial', 'sans-serif'],
+      tech: ['Arial', 'sans-serif'],
+    },
     },
   },
   plugins: [],

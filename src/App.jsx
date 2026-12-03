@@ -11,7 +11,7 @@ import {
   Achievements,
   Experiences,
   Footer,
-  Client
+  // UBSInternship,
 } from "./components";
 
 const App = () => {
@@ -20,86 +20,190 @@ const App = () => {
   const particleContainerRef = useRef(null);
 
   useEffect(() => {
-    let mouseX = 0;
-    let mouseY = 0;
-    let trailX = 0;
-    let trailY = 0;
+    const dot = dotRef.current;
+    const trail = trailRef.current;
+    const particleContainer = particleContainerRef.current;
 
-    const handleMouseMove = (e) => {
-      mouseX = e.clientX;
-      mouseY = e.clientY;
+    if (!dot || !trail || !particleContainer) return;
 
-      if (dotRef.current) {
-        dotRef.current.style.transform = `translate(${mouseX}px, ${mouseY}px)`;
-      }
+    let mouseX = window.innerWidth / 2;
+    let mouseY = window.innerHeight / 2;
+    let trailX = mouseX;
+    let trailY = mouseY;
 
-      createParticle(mouseX, mouseY);
-    };
+    let frameId = null;
+    let particleFrameId = null;
+    let lastParticleTime = 0;
+    let isMoving = false;
 
-    const animate = () => {
-      trailX += (mouseX - trailX) * 0.15;
-      trailY += (mouseY - trailY) * 0.15;
+    const PARTICLE_INTERVAL = 40;
+    const TRAIL_SMOOTHING = 0.30;
+    const MAX_PARTICLES = 25;
 
-      if (trailRef.current) {
-        trailRef.current.style.transform = `translate(${trailX}px, ${trailY}px)`;
-      }
-
-      requestAnimationFrame(animate);
+    const setPosition = (element, x, y) => {
+      element.style.transform =
+        `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
     };
 
     const createParticle = (x, y) => {
+      if (particleContainer.childElementCount >= MAX_PARTICLES) {
+        particleContainer.firstElementChild?.remove();
+      }
+
       const particle = document.createElement("div");
       particle.className = "cursor-particle";
       particle.style.left = `${x}px`;
       particle.style.top = `${y}px`;
-      particleContainerRef.current.appendChild(particle);
 
-      setTimeout(() => {
-        particle.remove();
-      }, 500);
+      particleContainer.appendChild(particle);
+
+      particle.addEventListener(
+        "animationend",
+        () => particle.remove(),
+        { once: true }
+      );
     };
 
-    window.addEventListener("mousemove", handleMouseMove);
-    animate();
+    const handlePointerMove = (event) => {
+      mouseX = event.clientX;
+      mouseY = event.clientY;
+      isMoving = true;
+
+      if (frameId === null) {
+        frameId = requestAnimationFrame(updateCursor);
+      }
+
+      const now = performance.now();
+
+      if (now - lastParticleTime >= PARTICLE_INTERVAL) {
+        createParticle(mouseX, mouseY);
+        lastParticleTime = now;
+      }
+    };
+
+    const updateCursor = () => {
+      frameId = null;
+
+      setPosition(dot, mouseX, mouseY);
+
+      trailX += (mouseX - trailX) * TRAIL_SMOOTHING;
+      trailY += (mouseY - trailY) * TRAIL_SMOOTHING;
+
+      const distanceX = mouseX - trailX;
+      const distanceY = mouseY - trailY;
+
+      if (Math.abs(distanceX) < 0.1 && Math.abs(distanceY) < 0.1) {
+        trailX = mouseX;
+        trailY = mouseY;
+      }
+
+      setPosition(trail, trailX, trailY);
+
+      if (trailX !== mouseX || trailY !== mouseY) {
+        frameId = requestAnimationFrame(updateCursor);
+      }
+    };
+
+    const handlePointerLeave = () => {
+      dot.style.opacity = "0";
+      trail.style.opacity = "0";
+    };
+
+    const handlePointerEnter = () => {
+      dot.style.opacity = "1";
+      trail.style.opacity = "1";
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        if (frameId !== null) {
+          cancelAnimationFrame(frameId);
+          frameId = null;
+        }
+      }
+    };
+
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+    if (!finePointer.matches) {
+      dot.style.display = "none";
+      trail.style.display = "none";
+      particleContainer.style.display = "none";
+      return;
+    }
+
+    window.addEventListener("pointermove", handlePointerMove, {
+      passive: true,
+    });
+    document.documentElement.addEventListener(
+      "pointerleave",
+      handlePointerLeave
+    );
+    document.documentElement.addEventListener(
+      "pointerenter",
+      handlePointerEnter
+    );
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    setPosition(dot, mouseX, mouseY);
+    setPosition(trail, trailX, trailY);
 
     return () => {
-      window.removeEventListener("mousemove", handleMouseMove);
+      window.removeEventListener("pointermove", handlePointerMove);
+      document.documentElement.removeEventListener(
+        "pointerleave",
+        handlePointerLeave
+      );
+      document.documentElement.removeEventListener(
+        "pointerenter",
+        handlePointerEnter
+      );
+      document.removeEventListener(
+        "visibilitychange",
+        handleVisibilityChange
+      );
+
+      if (frameId !== null) cancelAnimationFrame(frameId);
+      if (particleFrameId !== null) cancelAnimationFrame(particleFrameId);
+
+      particleContainer.replaceChildren();
     };
   }, []);
 
   return (
     <BrowserRouter>
-  <div className="relative">
-    <div className="fixed top-0 left-0 right-0 h-full -z-50 w-full">
-      <NeonInteractiveBG />
-    </div>
+      <div className="relative">
+        <div className="fixed top-0 left-0 right-0 h-full -z-50 w-full">
+          <NeonInteractiveBG />
+        </div>
 
-    {/* Mouse Cursor Effects */}
-    <div className="pointer-events-none fixed inset-0 z-[100]">
-      <div ref={dotRef} className="cursor-dot" />
-      <div ref={trailRef} className="cursor-trail" />
-      <div ref={particleContainerRef} className="cursor-particles-container" />
-    </div>
+        <div className="pointer-events-none fixed inset-0 z-[100]">
+          <div ref={dotRef} className="cursor-dot" />
+          <div ref={trailRef} className="cursor-trail" />
+          <div
+            ref={particleContainerRef}
+            className="cursor-particles-container"
+          />
+        </div>
 
-    {/* Main Content */}
-    <div className="relative z-10">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Client/> 
-      <Projects />
-      <Achievements />
-      <Experiences />
+        <div className="relative z-10">
+          <Navbar />
+          <Hero />
+          <About />
+          {/* <UBSInternship /> */}
+          <Skills />
+          {/* <Client /> */}
+          <Projects />
+          <Experiences />
+          <Achievements />
 
-      <div className="relative z-10">
-        <Contact />
-        <Footer />
+          <div className="relative z-10">
+            <Contact />
+            <Footer />
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</BrowserRouter>
-
+    </BrowserRouter>
   );
 };
 

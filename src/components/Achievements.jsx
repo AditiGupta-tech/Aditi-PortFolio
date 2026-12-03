@@ -19,82 +19,80 @@ const AchievementBlock = ({
   const contentRef = useRef(null);
   const tagRefs = useRef([]);
 
+
   useEffect(() => {
-    if (blockRef.current) {
-      gsap.fromTo(
-        blockRef.current,
-        { opacity: 0, y: 60 },
+    const block = blockRef.current;
+    if (!block) return;
+
+    const ctx = gsap.context(() => {
+      const timeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: block,
+          start: "top 90%",
+          toggleActions: "play none none reverse",
+        },
+      });
+
+      timeline.fromTo(
+        block,
+        { opacity: 0, y: 40 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 0.7,
           ease: "power2.out",
-          scrollTrigger: {
-            trigger: blockRef.current,
-            start: "top 90%",
-            toggleActions: "play none none reverse",
-          },
         }
       );
-    }
 
-    if (imageRef.current) {
-      gsap.fromTo(
-        imageRef.current,
-        { scale: 0.95, opacity: 0 },
-        {
-          scale: 1,
-          opacity: 1,
-          duration: 0.8,
-          delay: 0.2,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: imageRef.current,
-            start: "top 90%",
-            toggleActions: "play none none reverse",
+      if (imageRef.current) {
+        timeline.fromTo(
+          imageRef.current,
+          { scale: 0.96, opacity: 0 },
+          {
+            scale: 1,
+            opacity: 1,
+            duration: 0.7,
+            ease: "power2.out",
           },
-        }
-      );
-    }
+          0.1
+        );
+      }
 
-    if (contentRef.current) {
-      gsap.fromTo(
-        contentRef.current,
-        { opacity: 0, x: -50 },
-        {
-          opacity: 1,
-          x: 0,
-          duration: 0.8,
-          delay: 0.4,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: contentRef.current,
-            start: "top 90%",
-            toggleActions: "play none none reverse",
+      if (contentRef.current) {
+        timeline.fromTo(
+          contentRef.current,
+          { opacity: 0, x: -25 },
+          {
+            opacity: 1,
+            x: 0,
+            duration: 0.7,
+            ease: "power2.out",
           },
-        }
-      );
-    }
+          0.2
+        );
+      }
 
-    tagRefs.current.forEach((tag, i) => {
-      gsap.fromTo(
-        tag,
-        { opacity: 0, y: 20 },
-        {
-          opacity: 1,
-          y: 0,
-          delay: 0.5 + i * 0.05,
-          duration: 0.6,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: tag,
-            start: "top 95%",
-            toggleActions: "play none none reverse",
+      const tags = tagRefs.current.filter(Boolean);
+
+      if (tags.length) {
+        timeline.fromTo(
+          tags,
+          { opacity: 0, y: 12 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.4,
+            stagger: 0.06,
+            ease: "power2.out",
           },
-        }
-      );
-    });
+          0.35
+        );
+      }
+    }, block);
+
+    return () => ctx.revert();
   }, []);
+
 
   return (
     <div
@@ -108,20 +106,20 @@ const AchievementBlock = ({
                       border border-pink-500/50
                       bg-black bg-opacity-20 backdrop-filter backdrop-blur-sm
                       shadow-[0_0_10px_rgba(255,0,255,0.4),_0_0_20px_rgba(0,255,255,0.2)]
-                      transition-all duration-300 transform-gpu
+                      transform-gpu
                       group-hover:scale-[1.02]
                       group-hover:shadow-[0_0_15px_rgba(255,0,255,0.6),_0_0_30px_rgba(0,255,255,0.4)]
                       group-hover:-translate-y-1 group-hover:rotate-x-1 group-hover:rotate-y-1"></div>
-                      
+
       <div className="relative z-10 w-full md:w-1/2 overflow-hidden rounded-lg md:rounded-xl">
         <img
+          ref={imageRef}
           src={image}
           alt={name}
           className="w-full h-[220px] object-cover shadow-lg rounded-lg md:rounded-xl"
         />
       </div>
 
-      {/* Content Section */}
       <div
         ref={contentRef}
         className="relative z-10 w-full md:w-1/2 text-center md:text-left space-y-4 md:space-y-5"
@@ -129,9 +127,9 @@ const AchievementBlock = ({
         <h3 className="text-white text-[22px] font-bold tracking-wide">
           {name}
         </h3>
-       <div className="text-gray-200 text-[15px] leading-relaxed space-y-1">
-  {description}
-</div>
+        <div className="text-gray-200 text-[15px] leading-relaxed space-y-1">
+          {description}
+        </div>
 
         <div className="flex flex-wrap justify-center md:justify-start gap-2 mt-2">
           {tags.map((tag, i) => (
@@ -142,7 +140,7 @@ const AchievementBlock = ({
                           border border-current
                           ${tag.color}
                           bg-black bg-opacity-30 backdrop-filter backdrop-blur-sm
-                          shadow-sm transition-all duration-200`}
+                          shadow-sm`}
             >
               #{tag.name}
             </span>
@@ -223,7 +221,7 @@ const Achievements = () => {
           ref={headingRef}
           className={`${styles.sectionHeadText} text-transparent bg-clip-text
           bg-gradient-to-br from-pink-500 to-blue-500 animate-glow-glitch hover:animate-glow-flash
-          transition duration-500`}
+          transition`}
         >
           Achievements.
         </h2>
@@ -239,11 +237,11 @@ const Achievements = () => {
       </div>
 
       <div className="achievements-container mt-16 flex flex-col gap-12">
-  {achievements.map((achievement, index) => (
-    <AchievementBlock key={`achievement-${index}`} {...achievement} />
-  ))}
-   <Certificates/>
-</div>
+        {achievements.map((achievement, index) => (
+          <AchievementBlock key={`achievement-${index}`} {...achievement} />
+        ))}
+        <Certificates />
+      </div>
     </>
   );
 };

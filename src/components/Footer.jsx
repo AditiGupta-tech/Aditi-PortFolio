@@ -10,7 +10,7 @@ const Footer = () => {
       label: "GitHub",
     },
     {
-      href: "https://www.linkedin.com/in/aditi-gupta-464024324/",
+      href: "https://www.linkedin.com/in/aditi-gupta-profile/",
       icon: <Linkedin className="icon-glow" size={28} />,
       label: "LinkedIn",
     },
@@ -26,9 +26,7 @@ const Footer = () => {
   const controls = useAnimation();
 
   useEffect(() => {
-    if (inView) {
-      controls.start("visible");
-    }
+    controls.start(inView ? "visible" : "hidden");
   }, [inView, controls]);
 
   const itemVariants = {
